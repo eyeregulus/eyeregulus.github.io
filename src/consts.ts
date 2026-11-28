@@ -80,6 +80,7 @@ export const APPS = [
     name: 'Regulus Chart Astrology',
     icon: '/assets/images/apps/regulus-chart.png',
     desc: '네이탈·트랜짓·프로그래션 차트를 생성하는 점성학 도구',
+    sweph: true,
     links: [
       { label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=dev.regulus.chart' },
       { label: '사용법', url: '/어플리케이션 사용방법/regulus-chart-app-usage/' },
@@ -89,6 +90,7 @@ export const APPS = [
     name: 'Void of Course',
     icon: '/assets/images/apps/void-of-course.png',
     desc: '달이 어떤 행성과도 각을 맺지 않는 ‘보이드 시간’과 행성 역행 순행 체크 택일 전문 앱',
+    sweph: true,
     links: [
       { label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=dev.lioluna.voidofcourse' },
       { label: 'App Store', url: 'https://apps.apple.com/kr/app/void-of-course/id6777887938' },
@@ -99,6 +101,7 @@ export const APPS = [
     name: 'Numerology',
     icon: '/assets/images/apps/numerology.png',
     desc: '생년월일시를 넣고, 수비학 공식을 한눈에 계산하는 앱',
+    sweph: false,
     links: [
       { label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=com.numerology.finderapp' },
       { label: '사용법', url: '/어플리케이션 사용방법/num-app-usage/' },

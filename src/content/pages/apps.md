@@ -9,7 +9,7 @@ feature_row:
 - image_path: /assets/images/apps/void-of-course.png
   alt: Void of course
   title: Void of course
-  excerpt: 달의 보이드 시간, 10행성의 역행,순행 택일 전문 앱
+  excerpt: 달의 보이드 시간, 10행성의 역행,순행 택일 전문 앱 · SWISS EPHEMERIS Inside
   url: https://play.google.com/store/apps/details?id=dev.lioluna.voidofcourse
   btn_label: Google Play
   btn_class: btn--primary
@@ -44,7 +44,7 @@ feature_row:
 - image_path: /assets/images/apps/regulus-chart.png
   alt: Regulus Chart Astrology
   title: Regulus Chart Astrology
-  excerpt: 네이탈·트랜짓·프로그래션 차트를 오프라인에서 그려주는 앱
+  excerpt: 네이탈·트랜짓·프로그래션 차트를 오프라인에서 그려주는 앱 · SWISS EPHEMERIS Inside
   url: https://play.google.com/store/apps/details?id=dev.regulus.chart
   btn_label: Google Play
   btn_class: btn--primary

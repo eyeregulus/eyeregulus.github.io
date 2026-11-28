@@ -265,6 +265,28 @@ a.app__name:hover {
   line-height: 1.55;
 }
 
+.app__badge {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-family: var(--sans);
+  font-size: 0.64rem;
+  letter-spacing: 0.14em;
+  color: var(--gold);
+  border: 1px solid var(--gold-dim);
+  padding: 0.16rem 0.5rem;
+}
+.home-note {
+  margin: 0.35rem 0 0.9rem;
+  font-size: 0.85rem;
+  color: var(--dim);
+  line-height: 1.6;
+}
+.home-note b {
+  color: var(--head);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
 .app__links {
   display: flex;
   gap: 0.5rem;

@@ -43,7 +43,7 @@ export const GET: APIRoute = async () => {
       `- ${a.name}: ${a.desc} (${a.links
         .filter((l) => l.url.startsWith('http'))
         .map((l) => `${l.label} ${l.url}`)
-        .join(', ')})`,
+        .join(', ')})${a.sweph ? ' — 천체 계산: SWISS EPHEMERIS (정식 Professional License)' : ''}`,
   ).join('\n');
 
   const body = `# ${SITE.title} (아이레굴루스)
