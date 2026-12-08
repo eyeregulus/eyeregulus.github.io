@@ -12,14 +12,15 @@ This privacy policy applies to the 레굴루스 차트 점성학 (Regulus Chart 
 
 ## Summary
 
-- **The information you enter about your clients never leaves your device.** Names, birth dates, birth times, birth places, notes, and tags are stored only in the Application's private storage on your device.
+- **By default, the information you enter about your clients stays on your device.** Names, birth dates, birth times, birth places, notes, and tags are stored in the Application's private storage on your device.
+- **Optional account sync:** if you choose to sign in with Google or Apple, your charts, folders, favorites, and notes are stored in your account (Google Cloud Firestore) so they can be synced across your devices. You can use the Application without signing in, and you can delete your account at any time.
 - The Application collects **anonymous usage statistics** (which screens and features are used) and **de-identified chart statistics** (for example, sign distributions and which aspect types occur) to improve the Application.
 - The statistics we collect **cannot be used to identify any individual**, and it is not possible to reconstruct a birth date or birth time from them.
 - There is **no advertising**, and we do not sell or share data with advertisers or data brokers.
 
-## Information Stored Only on Your Device
+## Information Stored on Your Device
 
-The following is stored **only in the Application's private storage on your device** and is never transmitted to the Service Provider or to any third party:
+If you do not sign in, the following is stored **only in the Application's private storage on your device** and is never transmitted to the Service Provider or to any third party:
 
 - Client names
 - Birth dates, birth times, and birth places
@@ -30,6 +31,17 @@ The following is stored **only in the Application's private storage on your devi
 This information is used solely on your device to calculate and display astrology charts. All astronomical calculation is performed on-device using bundled Swiss Ephemeris data files, with no network access.
 
 The Application does not access your device's location, contacts, photos, camera, microphone, phone number, or advertising identifiers. A birth place is chosen from a city list built into the Application; it is not obtained from GPS or any location service.
+
+## Optional Account Sync
+
+Signing in is optional. If you sign in with Google or Apple:
+
+- **Account information:** your email address, display name, profile photo (if any), and a user ID provided by Firebase Authentication (Google LLC).
+- **Synced data:** your charts (names, birth dates, birth times, birth places, coordinates, time zones), folders, favorites, and notes are stored in Google Cloud Firestore (Google LLC), in a document that only your signed-in account can read or write. The data is encrypted in transit and at rest by Google.
+- This data is used **only** to sync your charts between your devices. It is not used for analytics or advertising and is not shared with anyone else.
+- Before your existing on-device charts are added to your account, the Application asks for your confirmation.
+
+**Deleting your account:** open the **Profile** tab and tap **Delete account**. Your account and all synced data are deleted immediately; charts on the device itself remain until you delete them or uninstall the Application. You can also request deletion without the app: see https://eyeregulus.dev/delete-account-regulus-chart/ .
 
 ## Information We Collect
 
@@ -63,7 +75,9 @@ Firebase Analytics assigns a randomly generated app instance identifier to each 
 
 The Application uses **RevenueCat** (RevenueCat, Inc.) to process the one-time in-app purchase that unlocks Pro features. RevenueCat receives a randomly generated app user identifier and purchase/receipt information from Apple's or Google's app store in order to verify your purchase and keep it unlocked across reinstalls; it does not receive your name, birth information, or any client information you have entered. RevenueCat's privacy policy: https://www.revenuecat.com/privacy
 
-No other third-party service receives data from the Application. Because client information never leaves your device, the Service Provider has nothing to disclose to third parties and nothing to provide in response to a legal request regarding that information.
+If you sign in, **Firebase Authentication** and **Cloud Firestore** (Google LLC) store your account information and synced data as described in "Optional Account Sync".
+
+No other third-party service receives data from the Application.
 
 ## Your Choices
 
@@ -73,7 +87,7 @@ No other third-party service receives data from the Application. Because client 
 
 ## Data Retention Policy
 
-Information you enter remains on your device until you delete the corresponding entry inside the Application or uninstall the Application. The Service Provider does not retain, and cannot access, that information.
+Information you enter remains on your device until you delete the corresponding entry inside the Application or uninstall the Application. If you sign in, synced data is kept in your account until you delete it in the Application or delete your account; deleting your account removes it immediately.
 
 Anonymous statistics are retained by Google Firebase Analytics according to the retention period configured for the project, after which they are deleted or retained only in aggregated form. If you have questions about data handling, you can contact the Service Provider at eyeregulus@gmail.com.
 
@@ -83,7 +97,7 @@ The Application does not address anyone under the age of 13 and does not knowing
 
 ## Security
 
-Because client information never leaves your device, the confidentiality of that information depends on the security of your device. The Service Provider recommends that you protect your device with a screen lock or equivalent measure.
+If you do not sign in, the confidentiality of that information depends on the security of your device. The Service Provider recommends that you protect your device with a screen lock or equivalent measure.
 
 If you are a practitioner who enters information about clients, please note that you are responsible for handling your clients' information appropriately under the laws that apply to you.
 
@@ -91,7 +105,7 @@ If you are a practitioner who enters information about clients, please note that
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of 2026-09-22
+This privacy policy is effective as of 2026-12-08
 
 ## Your Consent
 
