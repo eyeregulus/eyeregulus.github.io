@@ -87,7 +87,7 @@ hr {
 }
 
 .masthead__in {
-  max-width: 60rem;
+  max-width: 84rem;
   margin: 0 auto;
   padding: 1.5rem clamp(1.25rem, 5vw, 2.5rem);
   display: flex;
@@ -125,7 +125,7 @@ hr {
 /* ---------- shell ---------- */
 
 .shell {
-  max-width: 60rem;
+  max-width: 84rem;
   margin: 0 auto;
   padding: clamp(2.5rem, 6vw, 4rem) clamp(1.25rem, 5vw, 2.5rem)
     clamp(3rem, 8vw, 5rem);
@@ -590,6 +590,19 @@ a.app__name:hover {
   color: var(--head);
   background: var(--panel);
 }
+/* 넓은 화면: 표가 본문 폭을 끝까지 채운다. 좁으면 위의 block 으로 가로 스크롤. */
+@media (min-width: 52rem) {
+  .prose table {
+    display: table;
+  }
+}
+h1,
+h2,
+h3,
+.prose th,
+.prose td {
+  word-break: keep-all;
+}
 .prose hr {
   margin: 2.5rem 0;
 }
@@ -652,7 +665,7 @@ a.app__name:hover {
   background: var(--bg-deep);
 }
 .foot__in {
-  max-width: 60rem;
+  max-width: 84rem;
   margin: 0 auto;
   padding: 2rem clamp(1.25rem, 5vw, 2.5rem) 2.75rem;
   display: flex;
@@ -670,7 +683,7 @@ a.app__name:hover {
 }
 
 .foot__hits {
-  max-width: 60rem;
+  max-width: 84rem;
   margin: 0 auto;
   padding: 0 clamp(1.25rem, 5vw, 2.5rem) 2.5rem;
   font-size: 0.78rem;
