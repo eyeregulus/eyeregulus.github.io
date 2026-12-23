@@ -549,6 +549,7 @@ a.app__name:hover {
   text-decoration: underline;
   text-decoration-color: var(--gold-dim);
   text-underline-offset: 3px;
+  overflow-wrap: anywhere; /* 글에 그대로 적은 긴 주소가 폰 화면 밖으로 나가지 않게 */
 }
 .prose ul,
 .prose ol {

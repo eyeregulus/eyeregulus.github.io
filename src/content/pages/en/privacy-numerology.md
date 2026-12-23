@@ -7,66 +7,78 @@ layout: single
 
 This privacy policy applies to the Pythagoras Numerology app (hereby referred to as "Application") for mobile devices that was created by Eyeregulus (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS".
 
-## Information Collection and Use
+## Summary
 
-The Application collects information when you download and use it. This information may include information such as:
+- **The names and birth dates you enter are stored on your device and are not sent to the Service Provider.**
+- The Application does not use your device's location (GPS).
+- There is no account to create, and there are no in-app purchases.
+- The Application collects usage statistics through **Google Firebase Analytics** in order to improve.
+- The Application shows ads from **Google AdMob**. Your advertising identifier and IP address are then sent to Google.
 
-*   Your device's Internet Protocol address (e.g. IP address)
-*   The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
-*   The time spent on the Application
-*   The operating system you use on your mobile device
+## Information Stored on Your Device
 
-The Application collects your device's location, which helps the Service Provider determine your approximate geographical location and make use of in below ways:
+The following is stored in the Application's private storage on your device:
 
-*   **Geolocation Services:** The Service Provider utilizes location data to provide features such as personalized content, relevant recommendations, and location-based services.
-*   **Analytics and Improvements:** Aggregated and anonymized location data helps the Service Provider to analyze user behavior, identify trends, and improve the overall performance and functionality of the Application.
-*   **Third-Party Services:** Periodically, the Service Provider may transmit anonymized location data to external services. These services assist them in enhancing the Application and optimizing their offerings.
+- The names and birth dates of the people you add
+- Folders, favorites, and the date each person was added
+- Your language and display settings, and records the Application keeps for its own use, such as how many times it was opened
 
-The Service Provider may use the information you provided to contact you from time to time to provide you with important information, required notices and marketing promotions.
+All numbers are calculated on your device.
 
-For a better experience, while using the Application, the Service Provider may require you to provide us with certain personally identifiable information, including but not limited to Email, UserID, Age, gender, etc. The information that the Service Provider request will be retained by them and used as described in this privacy policy.
+If Google backup is turned on on your phone, this information may be backed up to your own Google Account and moved along when you change phones. The Service Provider cannot see this backup. If you uninstall the Application, this information is removed from your device.
+
+The Application does not access your device's location, contacts, photos, camera, microphone, or phone number.
+
+## Information We Collect
+
+To understand how the Application is used and to decide what to improve, the Application collects the following through **Google Firebase Analytics**:
+
+- Screens and tabs you open, whether you use features such as adding, editing, and deleting people, folders, favorites, search, and sorting, and the related counts
+- Whether a birth date was entered, and the number of letters in the name
+- The Life Path and Destiny numbers from the result
+- Your language and dark mode settings, whether you opened an external link, and whether ads were shown
+- Information that Firebase Analytics collects automatically: a randomly generated app instance identifier for each installation, the advertising identifier, device model, operating system and app version, and approximate region estimated from the IP address
+
+Names, birth dates, and folder names are not sent as statistics.
+
+## Advertising
+
+The Application shows ads from **Google AdMob**. For advertising, analytics, and fraud prevention, AdMob collects and shares your IP address (which may be used to estimate your general location), the advertising identifier and app set ID, usage such as app launches, taps, and video views, and diagnostic information about app performance. Ads may be personalized with this information.
+
+You can reset or delete your advertising ID in the ads menu of your phone's settings. How Google uses this information: https://policies.google.com/technologies/partner-sites
 
 ## Third Party Access
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+Google receives information from the Application:
 
-Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
+- **Firebase Analytics and AdMob:** the usage statistics and advertising information described above. https://policies.google.com/privacy
+- **Google Play:** used to check whether there is a new version. Nothing you entered is sent.
 
-*   [Google Play Services](https://policies.google.com/privacy)
-*   [AdMob](https://support.google.com/admob/answer/6128543?hl=en)
-*   [Google Analytics for Firebase](https://firebase.google.com/policies/analytics)
-*   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
-*   [Facebook](https://www.facebook.com/about/privacy/update/printable)
+Google is based in the United States, and information may be processed outside your country. The Service Provider may disclose information it holds when required by law.
 
-The Service Provider may disclose User Provided and Automatically Collected Information:
+## Your Choices
 
-*   as required by law, such as to comply with a subpoena, or similar legal process;
-*   when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;
-*   with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement.
-
-## Opt-Out Rights
-
-You can stop all collection of information by the Application easily by uninstalling it. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.
+- You can edit or delete the people you added at any time inside the Application.
+- Uninstalling the Application stops all statistics collection and ads.
+- You can turn off or delete Google backups in your phone's settings.
 
 ## Data Retention Policy
 
-The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you'd like them to delete User Provided Data that you have provided via the Application, please contact them at eyeregulus@gmail.com and they will respond in a reasonable time.
+Information stored on your device remains there until you delete it or uninstall the Application. Usage statistics are retained by Google Firebase Analytics according to the retention period configured for the project, after which they are deleted or retained only in aggregated form. If you have questions about data handling, please contact us at eyeregulus@gmail.com.
 
 ## Children
 
-The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13.
-
-The Application does not address anyone under the age of 13. The Service Provider does not knowingly collect personally identifiable information from children under 13 years of age. In the case the Service Provider discover that a child under 13 has provided personal information, the Service Provider will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact the Service Provider (eyeregulus@gmail.com) so that they will be able to take the necessary actions.
+The Application does not address anyone under the age of 13 and does not knowingly collect personally identifiable information from children under 13 years of age. If you are a parent or guardian and have questions, please contact the Service Provider at eyeregulus@gmail.com.
 
 ## Security
 
-The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.
+The names and birth dates you enter are on your device, so their confidentiality depends on the security of your device. The Service Provider recommends that you protect your device with a screen lock or equivalent measure. Information sent to Google is encrypted in transit.
 
 ## Changes
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of 2025-08-28
+This privacy policy is effective as of 2026-12-24.
 
 ## Your Consent
 

@@ -63,7 +63,7 @@ export const APPS = [
     name: 'Regulus Chart Astrology',
     icon: '/assets/images/apps/regulus-chart.png',
     desc: {
-      ko: '네이탈·트랜짓·프로그래션 차트를 생성하는 점성학 도구',
+      ko: '네이탈·트랜짓·프로그레션 차트를 생성하는 점성학 도구',
       en: 'An astrology tool that draws natal, transit, and progressed charts',
     },
     sweph: true,
@@ -91,7 +91,7 @@ export const APPS = [
     name: 'Numerology',
     icon: '/assets/images/apps/numerology.png',
     desc: {
-      ko: '생년월일시를 넣고, 수비학 공식을 한눈에 계산하는 앱',
+      ko: '이름과 생년월일을 넣고, 수비학 공식을 한눈에 계산하는 앱',
       en: 'Enter a name and birth date to see every numerology number at a glance',
     },
     sweph: false,

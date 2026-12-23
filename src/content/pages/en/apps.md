@@ -7,7 +7,7 @@ feature_row:
 - image_path: /assets/images/apps/void-of-course.png
   alt: Void of Course
   title: Void of Course
-  excerpt: Void of course Moon times and the retrograde and direct motion of 10 planets, for choosing your timing · SWISS EPHEMERIS Inside
+  excerpt: Void of course Moon times and the retrograde and direct motion of the planets, for choosing your timing · SWISS EPHEMERIS Inside
   url: https://play.google.com/store/apps/details?id=dev.lioluna.voidofcourse
   btn_label: Google Play
   btn_class: btn--primary

@@ -1,7 +1,8 @@
 ---
 date: 2025-12-11
+updated: 2026-12-24
 title: "수비학 계산기 앱 사용방법"
-description: "수비학 계산기 앱 사용법. 인생여정수·운명수·혼의수·성격수·완성수·생일수와 1년수·1달수를 입력 한 번으로 계산하는 방법과 숫자별 키워드."
+description: "수비학 계산기 앱 사용법. 이름과 생년월일로 인생여정수·운명수·혼의수·성격수·완성수·생일수와 1년수·1달수를 보는 방법, 숫자별 키워드, 사람 목록 정리까지 안내합니다."
 categories:
   - 어플리케이션 사용방법
 tags:
@@ -21,8 +22,21 @@ tags:
   - 오컬트
   - occult
 pinned: true
+feature_row:
+  - image_path: /assets/images/apps/numerology.png
+    alt: "Numerology"
+    title: "Numerology"
+    excerpt: "피타고라스 수비학 계산기 앱입니다."
+    url: "https://play.google.com/store/apps/details?id=com.numerology.finderapp"
+    btn_label: "Google Play"
+    btn_class: "btn--primary"
+    url2: "/privacy-numerology/"
+    btn_label2: "개인정보처리방침"
+    btn2_class: "btn--info"
+    url3: "/terms-numerology/"
+    btn_label3: "이용약관"
+    btn3_class: "btn--info"
 ---
-
 수비학 계산기(Numerology calculator) 어플리케이션 사용방법에 대한 안내입니다.
 
 ---
@@ -50,7 +64,6 @@ pinned: true
 | **성격 수** | 타인에게 비춰지는 나, 나의 첫인상과 외적 이미지 |
 | **완성 수** | 60세 이후, 인생의 후반기에 완성해야 할 에너지 |
 | **생일 수** | 내가 타고난 장점, 가장 잘하고 익숙한 부분 |
-
 | **1년 수** | *올해* 집중해야 하는 분야와 흐름 |
 | **1달 수** | *이번 달*에 집중해야 하는 분야와 흐름 |
 
@@ -77,30 +90,49 @@ pinned: true
 
 ### 3. 앱 사용 방법
 
-#### 1) 홈 화면 & 생일 입력
+#### 1) 사람 추가하기
 
-<img src="/assets/images/Contents/app-usages/N.png" width="250" style="display: block; margin: 0 auto; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-<br>
-<img src="/assets/images/Contents/app-usages/N_1.png" width="250" style="display: block; margin: 0 auto; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-<br>
-<img src="/assets/images/Contents/app-usages/N_c.png" width="250" style="display: block; margin: 0 auto; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-<br>
-
-**사용법:**
-*   **이름 입력**: 분석할 대상의 이름을 입력합니다.
-*   **생년월일 선택**: 달력 아이콘을 눌러 정확한 생년월일을 선택합니다.
-*   **계산하기**: 입력 후 **계산 버튼**을 누르면 즉시 분석 결과가 나타납니다.
+*   **홈** 오른쪽 아래의 **대상 추가** 버튼을 누릅니다.
+*   **이름**과 **생년월일(양력)**을 넣습니다. 둘 중 하나만 있어도 됩니다. 이름은 한글과 영문 모두 계산합니다.
+*   **빠른 입력**에는 `홍길동 1990.03.13`처럼 한 줄로 쓰거나, `19900313`처럼 날짜만 넣어도 됩니다.
+*   **저장하고 보기**를 누르면 바로 결과가 나옵니다.
 
 <br>
 
 #### 2) 결과 화면 (Result)
 
-<img src="/assets/images/Contents/app-usages/N_s.png" width="250" style="display: block; margin: 0 auto; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+*   **당신의 코어 넘버**: 인생여정 수, 운명 수, 혼의 수, 성격 수, 완성 수, 생일 수입니다. 숫자를 누르면 뜻과 실천 포인트가 나옵니다.
+*   **당신의 행운 숫자**: 이름의 글자 하나하나가 어떤 숫자인지 보여 줍니다.
+*   **올해의 흐름**: 올해의 1년수, 지금 나이로 보는 연령진동수, 이번 달의 1달수와 이번 달 제안입니다.
+*   **인생의 큰 그림**: 인생을 네 시기로 나눈 절정수·도전수와, 세 시기로 나눈 대주기입니다.
+*   이름만 넣으면 이름으로 정하는 수만, 생년월일만 넣으면 생년월일로 정하는 수만 나옵니다.
+
 <br>
 
-**주요 기능:**
-*   **종합 분석**: 앞서 설명한 모든 수비학 지표들을 한 페이지에서 보여줍니다.
-*   **현재의 흐름**: 올해와 이번 달의 운세(1년수, 1달수)를 통해 지금 시기에 필요한 조언을 얻을 수 있습니다.
+#### 3) 목록 정리하기 (홈)
+
+*   추가한 사람은 **홈**에 카드로 남습니다. 카드를 누르면 언제든지 결과를 다시 볼 수 있습니다.
+*   이름으로 **검색**하고, 최근 추가순·이름순·생일순으로 **정렬**합니다.
+*   카드의 **⋮** 버튼에서 즐겨찾기 추가, 정보 수정, 폴더 이동, 삭제를 할 수 있습니다.
+*   카드를 **길게 누르면** 여러 명을 골라 한꺼번에 옮기거나 지울 수 있습니다.
+*   **폴더**를 지워도 안에 있던 사람은 목록에 남습니다.
+
+<br>
+
+#### 4) 배우기와 설정
+
+*   **배우기**: 수비학이란 무엇인지, 주요 수 읽는 법, 마스터수 11·22·33, 1년수의 9년 주기, 숫자별 의미를 읽을 수 있습니다.
+*   **설정**: 다크모드와 언어(한국어·영어)를 바꿉니다.
+
+---
+
+### 💾 데이터 보관 안내
+*   이름과 생년월일은 휴대폰에 저장되며, Eyeregulus로 보내지 않습니다. 휴대폰의 Google 백업을 켜 두었다면 본인의 Google 계정에 백업될 수 있습니다.
+*   앱은 무료이고 광고가 나오며, 개선을 위해 사용 통계를 모읍니다. 자세한 내용은 [개인정보처리방침](/privacy-numerology/)에 있습니다.
+
+### 📄 법적 고지 (Legal)
+*   **[개인정보처리방침 (Privacy Policy)](/privacy-numerology/)**
+*   **[서비스 이용약관 (Terms & Conditions)](/terms-numerology/)**
 
 ---
 

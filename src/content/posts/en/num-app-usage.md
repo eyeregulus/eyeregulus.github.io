@@ -1,7 +1,8 @@
 ---
 date: 2025-12-11
+updated: 2026-12-24
 title: "How to Use the Numerology App"
-description: "How to use the Pythagoras Numerology app. Enter a name and birth date once to get your Life Path, Destiny, Soul Urge, Personality, Maturity, and Birthday numbers, plus your Personal Year and Month, with keywords for each number."
+description: "How to use the Pythagoras Numerology app: get your Life Path, Destiny, Soul Urge, Personality, Maturity, and Birthday numbers and your Personal Year and Month from a name and birth date, with keywords for each number and ways to organize your list."
 categories:
   - App Guides
 tags:
@@ -19,8 +20,21 @@ tags:
   - Astrology
   - Occult
 pinned: true
+feature_row:
+  - image_path: /assets/images/apps/numerology.png
+    alt: "Numerology"
+    title: "Numerology"
+    excerpt: "A Pythagorean numerology calculator."
+    url: "https://play.google.com/store/apps/details?id=com.numerology.finderapp"
+    btn_label: "Google Play"
+    btn_class: "btn--primary"
+    url2: "/en/privacy-numerology/"
+    btn_label2: "Privacy Policy"
+    btn2_class: "btn--info"
+    url3: "/en/terms-numerology/"
+    btn_label3: "Terms"
+    btn3_class: "btn--info"
 ---
-
 This is a guide to using the Pythagoras Numerology app.
 
 ---
@@ -74,32 +88,49 @@ Each number has its own energy and keywords.
 
 ### 3. How to use the app
 
-The screenshots below show the Korean version of the app.
+#### 1) Adding a person
 
-#### 1) Home screen and birth date
-
-<img src="/assets/images/Contents/app-usages/N.png" alt="Home screen with the name field" width="250" style="display: block; margin: 0 auto; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-<br>
-<img src="/assets/images/Contents/app-usages/N_1.png" alt="Home screen with a name and birth date entered" width="250" style="display: block; margin: 0 auto; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-<br>
-<img src="/assets/images/Contents/app-usages/N_c.png" alt="Calendar for choosing the birth date" width="250" style="display: block; margin: 0 auto; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-<br>
-
-**How to use it:**
-*   **Enter a name**: type the name of the person you want to look up.
-*   **Choose the birth date**: open the calendar and pick the exact date of birth.
-*   **Calculate**: tap **Calculate** and the results appear right away.
+*   Tap the **Add person** button at the bottom right of **Home**.
+*   Enter a **name** and a **birth date**. One of the two is enough. Names can be in English or Korean.
+*   In **Quick Entry**, you can write both on one line, such as `Jane Doe 1990.03.13`, or just the date, such as `19900313`.
+*   Tap **Save & view** to go straight to the results.
 
 <br>
 
 #### 2) Results
 
-<img src="/assets/images/Contents/app-usages/N_s.png" alt="Results screen listing every number" width="250" style="display: block; margin: 0 auto; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+*   **Your Core Numbers**: Life Path, Destiny, Soul Urge, Personality, Maturity, and Birthday. Tap a number for its meaning and ways to put it into practice.
+*   **Your Lucky Numbers**: shows which number each letter of the name stands for.
+*   **This Year's Flow**: your Personal Year, the Age Vibration based on your current age, and your Personal Month with a suggestion for this month.
+*   **The Bigger Picture**: Pinnacles and Challenges, which divide life into four periods, and Life Cycles, which divide it into three.
+*   With only a name, you see the numbers that come from the name. With only a birth date, you see the numbers that come from the date.
+
 <br>
 
-**Main features:**
-*   **Everything together**: all the numbers described above are shown on one page.
-*   **Where you are now**: the Personal Year and Personal Month numbers give you advice for this year and this month.
+#### 3) Organizing your list (Home)
+
+*   The people you add stay on **Home** as cards. Tap a card to see the results again at any time.
+*   **Search** by name, and **sort** by recently added, name, or birthday.
+*   The **⋮** button on a card lets you add it to favorites, edit the info, move it to a folder, or delete it.
+*   **Press and hold** a card to select several people, then move or delete them together.
+*   If you delete a **folder**, the people in it stay on your list.
+
+<br>
+
+#### 4) Learn and Settings
+
+*   **Learn**: read what numerology is, how to read the main numbers, the master numbers 11, 22, and 33, the 9-year Personal Year cycle, and the meaning of each number.
+*   **Settings**: change Dark Mode and the language (English or Korean).
+
+---
+
+### 💾 Where your data is kept
+*   Names and birth dates are stored on your phone and are not sent to Eyeregulus. If Google backup is turned on on your phone, they may be backed up to your own Google Account.
+*   The app is free and shows ads, and it collects usage statistics in order to improve. See the [Privacy Policy](/en/privacy-numerology/) for details.
+
+### 📄 Legal
+*   **[Privacy Policy](/en/privacy-numerology/)**
+*   **[Terms & Conditions](/en/terms-numerology/)**
 
 ---
 
