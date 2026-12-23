@@ -18,7 +18,7 @@ Node 20+ 필요. Ruby / Bundler 불필요.
 
 | 경로 | 내용 |
 | --- | --- |
-| `src/content/posts/*.md` | 글. 파일명(날짜 제외)이 그대로 URL slug. frontmatter: `title`, `date`, `categories`, `tags`, `pinned`, `feature_row?` |
+| `src/content/posts/*.md` | 글. 파일명(날짜 제외)이 그대로 URL slug. frontmatter: `title`, `date`, `categories`, `tags`, `pinned`, `updated?`, `feature_row?` |
 | `src/content/pages/*.md` | 단독 페이지 (about, apps, review, reserve, privacy-*, terms-*) |
 | `src/content/posts/en/*.md`, `src/content/pages/en/*.md` | 영어판. **한국어 파일과 같은 파일명** |
 | `src/i18n.ts` | **사이트 언어(전역 상수).** 언어 판정 + 메뉴·버튼·하단 글자의 한/영 |
@@ -30,8 +30,22 @@ Node 20+ 필요. Ruby / Bundler 불필요.
 | `src/pages/feed.xml.ts` | RSS |
 | `public/` | 정적 자산 (`assets/`, `CNAME`, `ads.txt`, 검색엔진 인증 파일 등) |
 
-디자인은 기존 minimal-mistakes 컴파일된 CSS(`public/assets/css/main.css`)와 JS 번들을
-그대로 재사용한다. 스타일을 바꾸려면 그 CSS를 교체하거나 페이지별 `<style>` 추가.
+디자인은 `src/styles/global.css` 한 파일이다. (`public/assets/css/main.css` 는 Jekyll 때 것으로 쓰지 않는다.)
+
+## 앱 방침 · 약관 · 사용법
+
+앱에 대한 글은 **앱 레포의 `기능.md` 만 보고** 고친다. 앱 코드를 다시 뒤지지 않는다.
+앱이 바뀌면 `기능.md` 를 먼저 고치고, 아래 글을 한국어와 `en/` 함께 고친다.
+
+| 앱 | 보는 파일 | 고치는 글 |
+| --- | --- | --- |
+| Void of Course | `Application/Void-of-course/기능.md` | `pages/privacy-void-of-course`, `pages/terms-void-of-course`, `posts/voc-app-usage` |
+| Regulus Chart | `Application/Regulus-chart/기능.md` | `pages/privacy-regulus-chart`, `pages/terms-regulus-chart`, `pages/delete-account-regulus-chart`, `posts/regulus-chart-app-usage` |
+| 수비학 계산기 | `Application/Numerology-finder/기능.md` | `pages/privacy-numerology`, `pages/terms-numerology`, `posts/num-app-usage` |
+
+- 앱 한 줄 소개는 `pages/apps.md` 와 `src/consts.ts` 의 `APPS`.
+- 방침·약관은 시행일을, 사용법은 머리말의 `updated` 를 그날 날짜로 바꾼다.
+- 사이트 자체의 방침·약관(맨 아래 팝업)은 `src/components/privacy-modal*.html`, `terms-modal*.html`.
 
 ## 한국어 / 영어
 
