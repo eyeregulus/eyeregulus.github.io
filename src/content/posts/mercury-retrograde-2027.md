@@ -12,6 +12,7 @@ tags:
   - 택일
   - 점성학
   - 보이드
+translation: /en/mercury-retrograde-2027/
 ---
 2027년 수성 역행은 **세 번**입니다. 첫 번째는 **2월 10일 새벽**에 시작합니다.
 
@@ -100,7 +101,3 @@ tags:
 ### 2028년 첫 수성 역행은 언제인가요?
 
 2028년 1월 24일부터 2월 14일까지입니다.
-
----
-
-English version: [Mercury Retrograde 2027 Dates](/en/mercury-retrograde-2027/)

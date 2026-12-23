@@ -4,6 +4,7 @@ description: "Mercury is retrograde three times in 2027: February 9 to March 3, 
 permalink: /en/mercury-retrograde-2027/
 layout: single
 lang: en
+translation: /현대점성학 공통/mercury-retrograde-2027/
 ---
 Mercury goes retrograde **three times** in 2027. The first one starts on **February 9**.
 
@@ -88,7 +89,3 @@ If you need to, yes. Read the terms more carefully than usual, and avoid the voi
 ### When is the first Mercury retrograde of 2028?
 
 January 24 to February 14, 2028.
-
----
-
-한국어: [2027년 수성 역행 기간 총정리](/%ED%98%84%EB%8C%80%EC%A0%90%EC%84%B1%ED%95%99%20%EA%B3%B5%ED%86%B5/mercury-retrograde-2027/)

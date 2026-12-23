@@ -117,6 +117,10 @@ hr {
 .masthead nav a[aria-current] {
   color: var(--head);
 }
+.masthead .lang {
+  color: var(--dim);
+  white-space: nowrap;
+}
 
 /* ---------- shell ---------- */
 

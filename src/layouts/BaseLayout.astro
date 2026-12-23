@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE, GOATCOUNTER_CODE } from '../consts';
+import { SITE, GOATCOUNTER_CODE, encodeHref } from '../consts';
 import { siteSchema } from '../lib/schema';
 import Masthead from '../components/Masthead.astro';
 import Footer from '../components/Footer.astro';
@@ -15,6 +15,8 @@ interface Props {
   isHome?: boolean;
   /** Page language; the site is Korean unless a page says otherwise. */
   lang?: string;
+  /** Path of this page in the other language. */
+  translation?: string;
   /** Extra JSON-LD objects for this page (BlogPosting, SoftwareApplication…). */
   jsonLd?: Record<string, unknown>[];
 }
@@ -28,6 +30,7 @@ const {
   modifiedTime,
   isHome = false,
   lang = SITE.locale,
+  translation,
   jsonLd = [],
 } = Astro.props;
 
@@ -36,6 +39,7 @@ const seoTitle = title.includes(SITE.title)
   ? title
   : `${title} ${SITE.titleSeparator} ${SITE.title}`;
 const ogImageAbs = new URL(ogImage ?? SITE.defaultOgImage, SITE.url).href;
+const translationUrl = translation && new URL(encodeHref(translation), SITE.url).href;
 const schemas = [...siteSchema(), ...jsonLd];
 ---
 
@@ -91,6 +95,12 @@ const schemas = [...siteSchema(), ...jsonLd];
     <meta name="twitter:image" content={ogImageAbs} />
 
     <link rel="canonical" href={canonical} />
+    {translationUrl && (
+      <>
+        <link rel="alternate" hreflang={lang === 'en' ? 'en' : 'ko'} href={canonical} />
+        <link rel="alternate" hreflang={lang === 'en' ? 'ko' : 'en'} href={translationUrl} />
+      </>
+    )}
     <link
       href="/feed.xml"
       type="application/atom+xml"
@@ -134,7 +144,7 @@ const schemas = [...siteSchema(), ...jsonLd];
         style="display:none;visibility:hidden"></iframe></noscript
     >
 
-    <Masthead />
+    <Masthead lang={lang} translation={translation} />
 
     <slot />
 
