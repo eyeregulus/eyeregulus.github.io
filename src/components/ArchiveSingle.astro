@@ -1,6 +1,7 @@
 ---
 import type { Post } from '../lib/posts';
 import { postHref, excerptText } from '../lib/posts';
+import { UI, langOf } from '../i18n';
 
 interface Props {
   post: Post;
@@ -9,8 +10,7 @@ interface Props {
 const { post, showExcerpt = false } = Astro.props;
 
 const url = postHref(post);
-const d = post.data.date;
-const dateStr = `${d.getUTCFullYear()}. ${d.getUTCMonth() + 1}. ${d.getUTCDate()}.`;
+const dateStr = UI[langOf(Astro.url)].date(post.data.date);
 const excerpt = post.data.feature_row?.[0]?.title ?? excerptText(post, 140);
 ---
 

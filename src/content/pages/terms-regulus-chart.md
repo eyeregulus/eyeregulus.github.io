@@ -1,39 +1,37 @@
 ---
-title: 레굴루스 차트 점성학 Terms & Conditions
+title: 레굴루스 차트 점성학 이용약관
 description: "Regulus Chart Astrology 앱 이용약관."
 permalink: /terms-regulus-chart/
 layout: single
+with_english: true
 ---
 
-레굴루스 차트 점성학 Terms & Conditions
-================================
+레굴루스 차트 점성학(Regulus Chart Astrology) 앱을 내려받거나 사용하면 이 약관이 자동으로 적용됩니다. 따라서 앱을 사용하기 전에 약관을 주의 깊게 읽어 주시기 바랍니다. 앱, 앱의 일부 또는 당사의 상표를 어떤 방식으로도 복사하거나 수정할 수 없습니다. 앱의 소스 코드를 추출하려고 시도해서는 안 되며, 앱을 다른 언어로 번역하거나 파생 버전을 만들어서도 안 됩니다. 앱 자체와 앱에 관련된 모든 상표권, 저작권, 데이터베이스권 및 그 밖의 지식재산권은 Eyeregulus에 있습니다.
 
-By downloading or using the 레굴루스 차트 점성학 (Regulus Chart Astrology) app, these terms will automatically apply to you – you should therefore make sure that you read them carefully before using the app. You're not allowed to copy or modify the app, any part of the app, or our trademarks in any way. You're not allowed to attempt to extract the source code of the app, and you also shouldn't try to translate the app into other languages or make derivative versions. The app itself, and all the trademarks, copyright, database rights, and other intellectual property rights related to it, still belong to Eyeregulus.
+Eyeregulus는 앱이 최대한 유용하고 효율적이도록 노력합니다. 이를 위해 언제든지 어떤 이유로든 앱을 변경하거나 서비스에 요금을 부과할 권리를 보유합니다. 무엇에 대한 비용인지 명확히 알리지 않고 앱이나 서비스에 요금을 청구하는 일은 없습니다.
 
-Eyeregulus is committed to ensuring that the app is as useful and efficient as possible. For that reason, we reserve the right to make changes to the app or to charge for its services at any time and for any reason. We will never charge you for the app or its services without making it very clear to you exactly what you're paying for.
+레굴루스 차트 점성학 앱은 점성 차트를 계산하고 표시하기 위해 이용자가 입력한 정보(내담자의 이름, 생년월일, 태어난 시간, 출생 도시 등)를 기기에 저장하고 처리합니다. 이 데이터는 기기에 남으며 Eyeregulus로 전송되지 않습니다. 휴대폰과 앱 접근을 안전하게 지키는 것은 이용자의 책임입니다. 따라서 기기의 공식 운영체제가 적용한 소프트웨어 제한을 없애는 탈옥이나 루팅은 하지 않으시기를 권합니다. 휴대폰이 악성코드, 바이러스, 악성 프로그램에 취약해지고 보안 기능이 손상될 수 있으며, 레굴루스 차트 점성학 앱이 제대로 작동하지 않거나 전혀 작동하지 않을 수 있습니다.
 
-The 레굴루스 차트 점성학 app stores and processes on your device the information you enter (such as a client's name, birth date, birth time, and birth city) in order to calculate and display astrology charts. This data stays on your device; it is not transmitted to Eyeregulus. It's your responsibility to keep your phone and access to the app secure. We therefore recommend that you do not jailbreak or root your phone, which is the process of removing software restrictions and limitations imposed by the official operating system of your device. It could make your phone vulnerable to malware/viruses/malicious programs, compromise your phone's security features, and could mean that the 레굴루스 차트 점성학 app won't work properly or at all.
+모든 점성 차트 계산은 기기 안에서 이루어지며 인터넷 연결이 필요하지 않습니다. 연결할 수 있을 때 앱은 Google Firebase Analytics(익명 사용·차트 통계)와 RevenueCat(일회성 Pro 구매 처리)을 이용합니다. 각각이 어떤 정보를 받는지는 [개인정보처리방침](/privacy-regulus-chart/)을 참고해 주세요. 두 서비스 모두 내담자에 관한 정보는 받지 않습니다.
 
-All astrology chart calculation happens on-device and does not require an internet connection. The app does use Google Firebase Analytics (for anonymous usage/chart statistics) and RevenueCat (to process the one-time Pro purchase) when a connection is available — see the Privacy Policy (/privacy-regulus-chart/) for what each of them receives. Neither service receives any information about your clients.
+## 점성학 면책 사항
 
-## Astrology Disclaimer
+앱은 자기 성찰, 공부, 오락을 위해 점성 차트와 관련 해석 정보를 제공합니다. 이는 전문적인 조언이 아닙니다. 앱의 어떤 내용도 자격을 갖춘 의료, 심리, 법률, 재무 전문가의 조언을 대신하지 않습니다. 앱이 제공한 정보를 바탕으로 내린 모든 결정의 책임은 전적으로 이용자에게 있으며, 이를 믿고 따른 결과로 생긴 직접적 또는 간접적 손실에 대해 Eyeregulus는 책임지지 않습니다.
 
-The app produces astrological charts and related interpretive information for the purposes of self-reflection, study, and entertainment. It is not professional advice. Nothing in the app is a substitute for advice from a qualified medical, psychological, legal, or financial professional. You are solely responsible for any decision you make based on information provided by the app, and Eyeregulus accepts no liability for any loss, direct or indirect, arising from reliance on it.
+## 책임과 한계
 
-## Responsibilities and Limitations
+Eyeregulus가 책임지지 않는 사항이 있습니다. Eyeregulus는 이용자가 앱을 사용하는 방식에 대해 항상 책임질 수는 없습니다. 예를 들어 기기의 충전 상태는 이용자가 유지해야 하며, 배터리가 방전되어 기기를 켤 수 없어 서비스를 이용하지 못한 경우 Eyeregulus는 책임지지 않습니다.
 
-There are certain things that Eyeregulus will not take responsibility for. Eyeregulus cannot always take responsibility for the way you use the app — for example, you need to make sure that your device stays charged; if it runs out of battery and you can't turn it on to use the service, Eyeregulus cannot accept responsibility.
+당사는 앱이 항상 최신 상태로 정확하게 유지되도록 노력하지만, 천문 계산은 앱에 포함된 기준 데이터에 의존합니다. 앱의 이 기능에 전적으로 의존하여 발생한 직접적 또는 간접적 손실에 대해 Eyeregulus는 책임지지 않습니다.
 
-Although we endeavour to ensure that the app is updated and correct at all times, astronomical calculations depend on bundled reference data, and Eyeregulus accepts no liability for any loss, direct or indirect, you experience as a result of relying wholly on this functionality of the app.
+언젠가 앱을 업데이트할 수 있습니다. 앱은 현재 Android와 iOS에서 사용할 수 있으며, 시스템 요구 사항(그리고 앱 제공을 확대하기로 결정하는 다른 시스템의 요구 사항)은 바뀔 수 있습니다. 앱을 계속 사용하려면 업데이트를 내려받아야 합니다. Eyeregulus는 앱이 항상 이용자에게 적합하도록, 또는 기기에 설치된 운영체제 버전에서 작동하도록 업데이트할 것을 약속하지 않습니다. 다만 이용자는 업데이트가 제공될 때 이를 항상 받아들이기로 약속합니다. 당사는 앱 제공을 중단할 수도 있으며, 이용자에게 종료를 통지하지 않고 언제든지 앱 사용을 종료할 수 있습니다. 별도로 알리지 않는 한, 종료 시 (a) 이 약관에서 이용자에게 부여된 권리와 라이선스는 끝나며, (b) 이용자는 앱 사용을 중단하고 필요한 경우 기기에서 삭제해야 합니다.
 
-At some point, we may wish to update the app. The app is currently available on Android and iOS – the system requirements (and any additional systems we decide to extend availability to) may change, and you'll need to download the updates if you want to keep using the app. Eyeregulus does not promise that it will always update the app so that it is relevant to you and/or works with the operating system version installed on your device. However, you promise to always accept updates to the application when offered to you. We may also wish to stop providing the app, and may terminate its use at any time without giving notice of termination to you. Unless we tell you otherwise, upon any termination (a) the rights and licenses granted to you in these terms will end and (b) you must stop using the app and, if needed, delete it from your device.
+## 이용약관의 변경
 
-## Changes to This Terms and Conditions
+이용약관은 수시로 변경될 수 있습니다. 변경 사항이 있는지 이 페이지를 주기적으로 확인하시기 바랍니다. 변경 사항은 이 페이지에 새로운 이용약관을 게시하여 알립니다.
 
-We may update our Terms and Conditions from time to time. You are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Terms and Conditions on this page.
+이 이용약관은 2026-09-22부터 적용됩니다.
 
-These terms and conditions are effective as of 2026-09-22
+## 문의
 
-## Contact Us
-
-If you have any questions or suggestions about our Terms and Conditions, do not hesitate to contact us at eyeregulus@gmail.com.
+이용약관에 관해 궁금한 점이나 제안이 있으시면 언제든지 eyeregulus@gmail.com 으로 연락해 주세요.

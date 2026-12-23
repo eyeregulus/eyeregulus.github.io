@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PROFILE, hubLinks, encodeHref } from '../../consts';
+import { profilePageSchema } from '../../lib/schema';
+import { UI, langOf, localPath } from '../../i18n';
+
+export const getStaticPaths = () => [
+  { params: { lang: undefined } },
+  { params: { lang: 'en' } },
+];
+
+const lang = langOf(Astro.url);
+const t = UI[lang];
+const title = `${PROFILE.displayName} — ${t.links}`;
+
+const href = (url: string) => (url.startsWith('/') ? encodeHref(url) : url);
+const external = (url: string) => url.startsWith('http');
+---
+
+<BaseLayout title={title} description={t.linksDescription} jsonLd={profilePageSchema(lang)}>
+  <main class="shell hub">
+    <img
+      class="hub__avatar"
+      src={PROFILE.avatar}
+      alt={PROFILE.displayName}
+      width="80"
+      height="80"
+    />
+    <h1 class="hub__name">{PROFILE.displayName}</h1>
+    <p class="hub__tag">{t.tagline}</p>
+
+    <nav class="hub__links" aria-label={t.links}>
+      {
+        hubLinks(lang).map((l) => (
+          <a
+            class="hub__link"
+            href={href(l.url)}
+            {...(external(l.url)
+              ? { target: '_blank', rel: 'noopener noreferrer' }
+              : {})}
+          >
+            {l.label}
+          </a>
+        ))
+      }
+    </nav>
+
+    <a class="hub__foot" href={localPath('/', lang)}>eyeregulus.dev</a>
+  </main>
+</BaseLayout>

@@ -1,7 +1,10 @@
 ---
 import { SITE, GOATCOUNTER_CODE } from '../consts';
+import { UI, langOf, localPath } from '../i18n';
 import Modals from './Modals.astro';
 
+const lang = langOf(Astro.url);
+const t = UI[lang];
 const year = new Date().getFullYear();
 
 // Fetch the visitor total at build time and bake it in as plain text. A live
@@ -28,9 +31,9 @@ try {
   <div class="foot__in">
     <span>&copy; {year} {SITE.title}</span>
     <span>
-      <a href="/links/">링크 모음</a> &nbsp;
-      <a href="#" onclick="openPrivacyModal(); return false;">개인정보처리방침</a> &nbsp;
-      <a href="#" onclick="openTermsModal(); return false;">이용약관</a>
+      <a href={localPath('/links/', lang)}>{t.allLinks}</a> &nbsp;
+      <a href="#" onclick="openPrivacyModal(); return false;">{t.privacy}</a> &nbsp;
+      <a href="#" onclick="openTermsModal(); return false;">{t.terms}</a>
     </span>
   </div>
   {visitCount && (

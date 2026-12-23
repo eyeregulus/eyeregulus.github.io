@@ -1,19 +1,21 @@
 ---
-import { MAIN_NAV, encodeHref } from '../consts';
+import { MAIN_NAV } from '../consts';
+import { langOf, localPath } from '../i18n';
 
 interface Props {
-  lang?: string;
-  /** Path of this page in the other language; no switch when absent. */
-  translation?: string;
+  /** This page in the other language; null sends 한/EN to the other home page. */
+  twin: string | null;
 }
-const { lang, translation } = Astro.props;
+const { twin } = Astro.props;
+const lang = langOf(Astro.url);
 const path = Astro.url.pathname;
-const isEn = lang === 'en';
+const ko = lang === 'ko' ? path : (twin ?? '/');
+const en = lang === 'en' ? path : (twin ?? '/en/');
 ---
 
 <header class="masthead">
   <div class="masthead__in">
-    <a href="/" class="brand">Eye regulus</a>
+    <a href={localPath('/', lang)} class="brand">Eye regulus</a>
     <nav>
       {
         MAIN_NAV.map((link) =>
@@ -23,23 +25,19 @@ const isEn = lang === 'en';
             </a>
           ) : (
             <a
-              href={link.url}
-              aria-current={path === link.url ? 'page' : undefined}
+              href={localPath(link.url, lang)}
+              aria-current={path === localPath(link.url, lang) ? 'page' : undefined}
             >
               {link.title}
             </a>
           ),
         )
       }
-      {
-        translation && (
-          <span class="lang">
-            <a href={isEn ? encodeHref(translation) : path} hreflang="ko" lang="ko" aria-label="한국어" aria-current={isEn ? undefined : 'page'}>한</a>
-            {' / '}
-            <a href={isEn ? path : encodeHref(translation)} hreflang="en" lang="en" aria-label="English" aria-current={isEn ? 'page' : undefined}>EN</a>
-          </span>
-        )
-      }
+      <span class="lang">
+        <a href={ko} hreflang="ko" lang="ko" aria-label="한국어" aria-current={lang === 'ko' ? 'page' : undefined}>한</a>
+        {' / '}
+        <a href={en} hreflang="en" lang="en" aria-label="English" aria-current={lang === 'en' ? 'page' : undefined}>EN</a>
+      </span>
     </nav>
   </div>
 </header>

@@ -3,6 +3,7 @@ import { SITE, slugify } from '../consts';
 import {
   getSortedPosts,
   postHref,
+  postTwin,
   readTime,
   excerptText,
   categorySlug,
@@ -12,6 +13,7 @@ import BaseLayout from './BaseLayout.astro';
 import Sidebar from '../components/Sidebar.astro';
 import FeatureRow from '../components/FeatureRow.astro';
 import { postSchema } from '../lib/schema';
+import { UI, langOf, localPath } from '../i18n';
 
 interface Props {
   post: Post;
@@ -19,7 +21,11 @@ interface Props {
 const { post } = Astro.props;
 const { title, date, updated, tags, categories, feature_row } = post.data;
 
-const all = await getSortedPosts();
+const lang = langOf(Astro.url);
+const t = UI[lang];
+const twin = await postTwin(post);
+
+const all = await getSortedPosts(lang);
 const idx = all.findIndex((p) => p.id === post.id);
 const olderPost = all[idx + 1];
 const newerPost = all[idx - 1];
@@ -27,7 +33,9 @@ const newerPost = all[idx - 1];
 const category = categories[0];
 const description = post.data.description ?? excerptText(post, 160);
 const href = postHref(post);
-const categoryUrl = category ? `/categories/${categorySlug(category)}/` : undefined;
+const categoryUrl = category
+  ? localPath(`/categories/${categorySlug(category)}/`, lang)
+  : undefined;
 
 const toIso = (d: Date) =>
   `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}-${String(
@@ -35,12 +43,11 @@ const toIso = (d: Date) =>
   ).padStart(2, '0')}T00:00:00+00:00`;
 const iso = toIso(date);
 const isoMod = updated ? toIso(updated) : undefined;
-const dateStr = `${date.getUTCFullYear()}. ${date.getUTCMonth() + 1}. ${date.getUTCDate()}.`;
 
 const sortedTags = [...tags].sort((a, b) => a.localeCompare(b, 'ko'));
 const ogImage = feature_row?.[0]?.image_path;
 
-const jsonLd = postSchema({
+const jsonLd = postSchema(lang, {
   title,
   description,
   url: href,
@@ -60,15 +67,15 @@ const jsonLd = postSchema({
   publishedTime={iso}
   modifiedTime={isoMod}
   jsonLd={jsonLd}
-  translation={post.data.translation}
+  twin={twin ? postHref(twin) : null}
 >
   <div class="shell shell--split">
     <Sidebar activeCategory={category} />
 
     <article>
-      {category && <a class="article__cat" href={`/categories/${categorySlug(category)}/`}>{category}</a>}
+      {category && <a class="article__cat" href={categoryUrl}>{category}</a>}
       <h1 class="article__title">{title}</h1>
-      <p class="article__meta">{SITE.name} · {dateStr} · {readTime(post)}</p>
+      <p class="article__meta">{SITE.name} · {t.date(date)} · {readTime(post)}</p>
 
       <div class="prose">
         {feature_row && <FeatureRow features={feature_row} />}
@@ -78,8 +85,8 @@ const jsonLd = postSchema({
       {
         sortedTags.length > 0 && (
           <div class="tags">
-            {sortedTags.map((t) => (
-              <a href={`/tags/#${slugify(t)}`} set:text={t} />
+            {sortedTags.map((tag) => (
+              <a href={localPath(`/tags/#${slugify(tag)}`, lang)} set:text={tag} />
             ))}
           </div>
         )
@@ -90,7 +97,7 @@ const jsonLd = postSchema({
           <nav class="pn">
             {olderPost ? (
               <a href={postHref(olderPost)}>
-                <span class="k">이전</span>
+                <span class="k">{t.prev}</span>
                 {olderPost.data.title}
               </a>
             ) : (
@@ -98,7 +105,7 @@ const jsonLd = postSchema({
             )}
             {newerPost ? (
               <a href={postHref(newerPost)} class="r">
-                <span class="k">다음</span>
+                <span class="k">{t.next}</span>
                 {newerPost.data.title}
               </a>
             ) : (

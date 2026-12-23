@@ -1,14 +1,12 @@
 // Site-wide configuration ported from the old Jekyll _config.yml / _data.
+// Everything that changes with the language lives in i18n.ts.
+import { UI, localPath, type Lang } from './i18n';
 
 export const SITE = {
   title: 'Eye regulus',
   titleSeparator: '-',
   name: 'eyeregulus',
-  description:
-    '현대점성학과 수비학으로 나를 이해하는 이야기. 보이드 오브 코스, 네이탈 차트, 수비학 계산 앱도 함께.',
   url: 'https://eyeregulus.dev',
-  locale: 'ko-KR',
-  ogLocale: 'ko_KR',
   wordsPerMinute: 200,
   defaultOgImage: '/assets/images/og-default.png',
   googleSiteVerification: 'ckejiakpT65_svdpAjoaXIyEPq3GH89EL-gHGyA_7Cs',
@@ -30,22 +28,7 @@ export const PROFILE = {
   displayName: 'Eye of regulus',
   alternateNames: ['아이레굴루스', 'Eyeregulus', 'Eye of regulus Astrology'],
   avatar: '/assets/images/Category/Lion_1.png',
-  tagline: '사자의 눈으로 세상을 헤아린다',
-  taglineEn: 'Fathoming the world with the eyes of a lion',
-  summary:
-    '현대점성학과 수비학으로 나를 이해하는 이야기를 글과 영상으로 나눕니다. 보이드 오브 코스, 네이탈 차트, 수비학 계산 앱을 직접 만들어 배포하는 1인 창작자·개발자.',
-  knowsAbout: [
-    '현대점성학',
-    '수비학',
-    '보이드 오브 코스',
-    '네이탈 차트',
-    'Astrology',
-    'Numerology',
-  ],
 };
-
-export const TAGLINE = '사자의 눈으로 세상을 헤아린다';
-export const INTRO = '';
 
 export const YOUTUBE_URL = 'https://www.youtube.com/@Eyeofregulus_Astrology';
 // Canonical (never-changing) channel URL — safe anchor for schema sameAs.
@@ -79,42 +62,55 @@ export const APPS = [
   {
     name: 'Regulus Chart Astrology',
     icon: '/assets/images/apps/regulus-chart.png',
-    desc: '네이탈·트랜짓·프로그래션 차트를 생성하는 점성학 도구',
+    desc: {
+      ko: '네이탈·트랜짓·프로그래션 차트를 생성하는 점성학 도구',
+      en: 'An astrology tool that draws natal, transit, and progressed charts',
+    },
     sweph: true,
-    links: [
+    /** File name of the how-to post. */
+    guide: 'regulus-chart-app-usage',
+    stores: [
       { label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=dev.regulus.chart' },
-      { label: '사용법', url: '/어플리케이션 사용방법/regulus-chart-app-usage/' },
     ],
   },
   {
     name: 'Void of Course',
     icon: '/assets/images/apps/void-of-course.png',
-    desc: '달이 어떤 행성과도 각을 맺지 않는 ‘보이드 시간’과 행성 역행 순행 체크 택일 전문 앱',
+    desc: {
+      ko: '달이 어떤 행성과도 각을 맺지 않는 ‘보이드 시간’과 행성 역행 순행 체크 택일 전문 앱',
+      en: 'Shows when the Moon is void of course and when planets turn retrograde or direct, so you can pick your timing',
+    },
     sweph: true,
-    links: [
+    guide: 'voc-app-usage',
+    stores: [
       { label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=dev.lioluna.voidofcourse' },
       { label: 'App Store', url: 'https://apps.apple.com/kr/app/void-of-course/id6777887938' },
-      { label: '사용법', url: '/어플리케이션 사용방법/voc-app-usage/' },
     ],
   },
   {
     name: 'Numerology',
     icon: '/assets/images/apps/numerology.png',
-    desc: '생년월일시를 넣고, 수비학 공식을 한눈에 계산하는 앱',
+    desc: {
+      ko: '생년월일시를 넣고, 수비학 공식을 한눈에 계산하는 앱',
+      en: 'Enter a name and birth date to see every numerology number at a glance',
+    },
     sweph: false,
-    links: [
+    guide: 'num-app-usage',
+    stores: [
       { label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=com.numerology.finderapp' },
-      { label: '사용법', url: '/어플리케이션 사용방법/num-app-usage/' },
     ],
   },
 ];
 
+export const guidePath = (guide: string, lang: Lang) =>
+  lang === 'en' ? `/en/${guide}/` : `/어플리케이션 사용방법/${guide}/`;
+
 // Curated link hub shown on /links/ — the Linktree replacement.
 // Kept deliberately short: one tap-target per line, no sub-text.
 // Order = tap order on the page and the ItemList in schema.
-export const HUB_LINKS: { label: string; url: string }[] = [
-  { label: '홈페이지', url: '/' },
-  { label: '앱', url: '/apps/' },
+export const hubLinks = (lang: Lang) => [
+  { label: UI[lang].website, url: localPath('/', lang) },
+  { label: UI[lang].apps, url: localPath('/apps/', lang) },
   { label: 'YouTube', url: YOUTUBE_URL },
 ];
 
@@ -127,6 +123,10 @@ export const CATEGORY_DESC: Record<string, string> = {
   '수비학': '수비학의 수와 그 의미',
   '현대점성학 중급': '',
   '현대점성학 고급': '',
+  'Astrology Basics': 'The 12 signs · 2 polarities · 4 elements · 3 qualities',
+  'Astrology in Practice': 'Void of course times, finding your birth time, and other practical topics',
+  'App Guides': 'Void of Course · Numerology · Regulus Chart Astrology',
+  'How I See the World': 'Why astrology · How I approach it',
 };
 
 // Order categories appear in on the home page.
@@ -135,9 +135,14 @@ export const CATEGORY_ORDER = [
   '어플리케이션 사용방법',
   '현대점성학 공통',
   '현대점성학 초급',
+  'How I See the World',
+  'App Guides',
+  'Astrology in Practice',
+  'Astrology Basics',
 ];
 
-// _data/category_map.yml : Korean category name -> English archive slug
+// Category name -> archive slug. Both languages share the slug, so
+// /categories/<slug>/ and /en/categories/<slug>/ are each other's translation.
 export const CATEGORY_MAP: Record<string, string> = {
   '현대점성학 초급': 'astrology-beginner',
   '현대점성학 중급': 'astrology-intermediate',
@@ -146,12 +151,11 @@ export const CATEGORY_MAP: Record<string, string> = {
   '수비학': 'numerology',
   '내가 바라보는 세상': 'ego',
   '어플리케이션 사용방법': 'app-usage',
+  'Astrology Basics': 'astrology-beginner',
+  'Astrology in Practice': 'astrology-common',
+  'How I See the World': 'ego',
+  'App Guides': 'app-usage',
 };
-
-// English slug -> Korean category name (reverse lookup for archive pages)
-export const CATEGORY_MAP_REVERSE: Record<string, string> = Object.fromEntries(
-  Object.entries(CATEGORY_MAP).map(([k, v]) => [v, k]),
-);
 
 export function categorySlug(name: string): string {
   return CATEGORY_MAP[name] ?? slugify(name);

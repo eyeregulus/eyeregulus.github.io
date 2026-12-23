@@ -1,4 +1,5 @@
-import { SITE, SAME_AS, APPS, PROFILE, HUB_LINKS, encodeHref } from '../consts';
+import { SITE, SAME_AS, APPS, PROFILE, hubLinks, guidePath, encodeHref } from '../consts';
+import { UI, localPath, type Lang } from '../i18n';
 
 const abs = (path: string) => new URL(path, SITE.url).href;
 
@@ -8,7 +9,7 @@ const SITE_ID = SITE.url + '/#website';
 
 /** Site-wide Person + Organization + WebSite. Emitted on every page so search
  *  engines and AI resolve the brand to one linked entity (sameAs everywhere). */
-export function siteSchema() {
+export function siteSchema(lang: Lang) {
   return [
     {
       '@context': 'https://schema.org',
@@ -18,9 +19,9 @@ export function siteSchema() {
       alternateName: PROFILE.alternateNames,
       url: SITE.url + '/',
       image: abs(PROFILE.avatar),
-      description: PROFILE.summary,
+      description: UI[lang].summary,
       email: 'eyeregulus@gmail.com',
-      knowsAbout: PROFILE.knowsAbout,
+      knowsAbout: UI[lang].knowsAbout,
       sameAs: SAME_AS,
     },
     {
@@ -41,23 +42,25 @@ export function siteSchema() {
       '@id': SITE_ID,
       name: SITE.title,
       url: SITE.url + '/',
-      inLanguage: 'ko-KR',
-      description: SITE.description,
+      inLanguage: [UI.ko.htmlLang, UI.en.htmlLang],
+      description: UI[lang].siteDescription,
       publisher: { '@id': ORG_ID },
     },
   ];
 }
 
 /** ProfilePage + ItemList for the /links/ hub (the Linktree replacement). */
-export function profilePageSchema() {
+export function profilePageSchema(lang: Lang) {
+  const url = SITE.url + localPath('/links/', lang);
+  const links = hubLinks(lang);
   return [
     {
       '@context': 'https://schema.org',
       '@type': 'ProfilePage',
-      '@id': SITE.url + '/links/#profilepage',
-      url: SITE.url + '/links/',
-      name: `${PROFILE.displayName} — 모든 링크`,
-      inLanguage: 'ko-KR',
+      '@id': url + '#profilepage',
+      url,
+      name: `${PROFILE.displayName} — ${UI[lang].allLinks}`,
+      inLanguage: UI[lang].htmlLang,
       isPartOf: { '@id': SITE_ID },
       about: { '@id': PERSON_ID },
       mainEntity: { '@id': PERSON_ID },
@@ -65,10 +68,10 @@ export function profilePageSchema() {
     {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      name: `${PROFILE.displayName} 링크 모음`,
+      name: `${PROFILE.displayName} ${UI[lang].allLinks}`,
       itemListOrder: 'https://schema.org/ItemListOrderAscending',
-      numberOfItems: HUB_LINKS.length,
-      itemListElement: HUB_LINKS.map((l, i) => ({
+      numberOfItems: links.length,
+      itemListElement: links.map((l, i) => ({
         '@type': 'ListItem',
         position: i + 1,
         name: l.label,
@@ -90,7 +93,7 @@ interface PostSchemaInput {
 }
 
 /** BlogPosting + BreadcrumbList for an article. */
-export function postSchema(p: PostSchemaInput) {
+export function postSchema(lang: Lang, p: PostSchemaInput) {
   const pageUrl = SITE.url + p.url;
   const image = abs(p.image ?? SITE.defaultOgImage);
 
@@ -100,7 +103,7 @@ export function postSchema(p: PostSchemaInput) {
     headline: p.title,
     description: p.description,
     image,
-    inLanguage: 'ko-KR',
+    inLanguage: UI[lang].htmlLang,
     datePublished: p.datePublished,
     dateModified: p.dateModified ?? p.datePublished,
     author: { '@type': 'Person', name: SITE.name, url: SITE.url + '/' },
@@ -117,7 +120,7 @@ export function postSchema(p: PostSchemaInput) {
   };
 
   const crumbs: { name: string; item?: string }[] = [
-    { name: '홈', item: SITE.url + '/' },
+    { name: UI[lang].home, item: SITE.url + localPath('/', lang) },
   ];
   if (p.category && p.categoryUrl) {
     crumbs.push({ name: p.category, item: SITE.url + p.categoryUrl });
@@ -139,23 +142,22 @@ export function postSchema(p: PostSchemaInput) {
 }
 
 /** SoftwareApplication for each of the apps (used on /apps/). */
-export function appsSchema() {
+export function appsSchema(lang: Lang) {
   return APPS.map((app) => {
-    const play = app.links.find((l) => l.url.includes('play.google.com'))?.url;
-    const appstore = app.links.find((l) => l.url.includes('apps.apple.com'))?.url;
-    const usage = app.links.find((l) => l.label === '사용법')?.url;
+    const play = app.stores.find((l) => l.url.includes('play.google.com'))?.url;
+    const appstore = app.stores.find((l) => l.url.includes('apps.apple.com'))?.url;
     return {
       '@context': 'https://schema.org',
       '@type': 'SoftwareApplication',
       name: app.name,
-      description: app.desc,
+      description: app.desc[lang],
       applicationCategory: 'LifestyleApplication',
       operatingSystem: appstore ? 'ANDROID, iOS' : 'ANDROID',
       image: abs(app.icon),
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'KRW' },
       author: { '@type': 'Organization', name: SITE.title },
       sameAs: [play, appstore].filter(Boolean),
-      ...(usage ? { url: SITE.url + encodeHref(usage) } : {}),
+      url: SITE.url + encodeHref(guidePath(app.guide, lang)),
     };
   });
 }

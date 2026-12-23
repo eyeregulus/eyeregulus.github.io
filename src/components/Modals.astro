@@ -1,10 +1,15 @@
 ---
-import privacyHtml from './privacy-modal.html?raw';
-import termsHtml from './terms-modal.html?raw';
+import privacyKo from './privacy-modal.html?raw';
+import termsKo from './terms-modal.html?raw';
+import privacyEn from './privacy-modal.en.html?raw';
+import termsEn from './terms-modal.en.html?raw';
+import { langOf } from '../i18n';
+
+const en = langOf(Astro.url) === 'en';
 ---
 
-<Fragment set:html={privacyHtml} />
-<Fragment set:html={termsHtml} />
+<Fragment set:html={en ? privacyEn : privacyKo} />
+<Fragment set:html={en ? termsEn : termsKo} />
 
 <style is:global>
   .privacy-modal {

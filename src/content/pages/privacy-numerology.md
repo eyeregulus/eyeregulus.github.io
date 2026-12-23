@@ -1,39 +1,37 @@
 ---
-title: 수비학 계산기 Privacy Policy
+title: 수비학 계산기 개인정보처리방침
 description: "수비학 계산기(Numerology) 앱 개인정보처리방침."
 permalink: /privacy-numerology/
 layout: single
+with_english: true
 ---
 
-수비학 계산기 Privacy Policy
-================================
+이 개인정보처리방침은 Eyeregulus(이하 ‘서비스 제공자’)가 무료 서비스로 만든 모바일 기기용 수비학 계산기 앱(이하 ‘애플리케이션’)에 적용됩니다. 이 서비스는 ‘있는 그대로(AS IS)’ 제공됩니다.
 
-This privacy policy applies to the 수비학 계산기 app (hereby referred to as "Application") for mobile devices that was created by Eyeregulus (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS".
+## 정보의 수집 및 이용
 
-## Information Collection and Use
+애플리케이션은 이용자가 이를 내려받아 사용할 때 정보를 수집합니다. 여기에는 다음과 같은 정보가 포함될 수 있습니다.
 
-The Application collects information when you download and use it. This information may include information such as:
+*   기기의 인터넷 프로토콜 주소(예: IP 주소)
+*   이용자가 방문한 애플리케이션의 페이지, 방문 일시, 해당 페이지에서 보낸 시간
+*   애플리케이션에서 보낸 시간
+*   모바일 기기에서 사용하는 운영체제
 
-*   Your device's Internet Protocol address (e.g. IP address)
-*   The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
-*   The time spent on the Application
-*   The operating system you use on your mobile device
+애플리케이션은 기기의 위치를 수집합니다. 서비스 제공자는 이를 통해 이용자의 대략적인 지리적 위치를 파악하며, 다음과 같이 이용합니다.
 
-The Application collects your device's location, which helps the Service Provider determine your approximate geographical location and make use of in below ways:
+*   **위치 정보 서비스:** 서비스 제공자는 맞춤형 콘텐츠, 관련 추천, 위치 기반 서비스 등의 기능을 제공하기 위해 위치 데이터를 이용합니다.
+*   **분석 및 개선:** 집계 및 익명화된 위치 데이터는 서비스 제공자가 이용자 행동을 분석하고, 추세를 파악하고, 애플리케이션의 전반적인 성능과 기능을 개선하는 데 도움이 됩니다.
+*   **제3자 서비스:** 서비스 제공자는 익명화된 위치 데이터를 주기적으로 외부 서비스에 전송할 수 있습니다. 이러한 서비스는 애플리케이션을 향상하고 제공 내용을 최적화하는 데 도움을 줍니다.
 
-*   **Geolocation Services:** The Service Provider utilizes location data to provide features such as personalized content, relevant recommendations, and location-based services.
-*   **Analytics and Improvements:** Aggregated and anonymized location data helps the Service Provider to analyze user behavior, identify trends, and improve the overall performance and functionality of the Application.
-*   **Third-Party Services:** Periodically, the Service Provider may transmit anonymized location data to external services. These services assist them in enhancing the Application and optimizing their offerings.
+서비스 제공자는 이용자가 제공한 정보를 이용하여 중요한 정보, 필수 고지 사항, 마케팅 프로모션을 알리기 위해 때때로 이용자에게 연락할 수 있습니다.
 
-The Service Provider may use the information you provided to contact you from time to time to provide you with important information, required notices and marketing promotions.
+더 나은 이용 경험을 위해, 서비스 제공자는 애플리케이션을 사용하는 동안 이메일, 사용자 ID, 나이, 성별 등을 포함하되 이에 한정되지 않는 개인 식별 정보를 제공하도록 요청할 수 있습니다. 서비스 제공자가 요청한 정보는 서비스 제공자가 보유하며, 이 개인정보처리방침에 설명된 대로 이용합니다.
 
-For a better experience, while using the Application, the Service Provider may require you to provide us with certain personally identifiable information, including but not limited to Email, UserID, Age, gender, etc. The information that the Service Provider request will be retained by them and used as described in this privacy policy.
+## 제3자의 접근
 
-## Third Party Access
+애플리케이션과 서비스를 개선하기 위해, 집계되고 익명화된 데이터만 주기적으로 외부 서비스에 전송됩니다. 서비스 제공자는 이 개인정보처리방침에 설명된 방식으로 이용자의 정보를 제3자와 공유할 수 있습니다.
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
-
-Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
+애플리케이션은 데이터 처리에 관한 자체 개인정보처리방침을 가진 제3자 서비스를 이용합니다. 애플리케이션이 이용하는 제3자 서비스 제공업체의 개인정보처리방침 링크는 다음과 같습니다.
 
 *   [Google Play Services](https://policies.google.com/privacy)
 *   [AdMob](https://support.google.com/admob/answer/6128543?hl=en)
@@ -41,40 +39,40 @@ Please note that the Application utilizes third-party services that have their o
 *   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
 *   [Facebook](https://www.facebook.com/about/privacy/update/printable)
 
-The Service Provider may disclose User Provided and Automatically Collected Information:
+서비스 제공자는 다음의 경우 이용자가 제공한 정보와 자동으로 수집된 정보를 공개할 수 있습니다.
 
-*   as required by law, such as to comply with a subpoena, or similar legal process;
-*   when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;
-*   with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement.
+*   소환장이나 이와 유사한 법적 절차를 따르는 등 법률에 따라 필요한 경우
+*   서비스 제공자의 권리를 보호하거나, 이용자 또는 다른 사람의 안전을 보호하거나, 사기를 조사하거나, 정부의 요청에 응하기 위해 공개가 필요하다고 선의로 믿는 경우
+*   서비스 제공자를 대신하여 일하고, 공개된 정보를 독자적으로 이용하지 않으며, 이 개인정보처리방침에 명시된 규칙을 따르기로 동의한 신뢰할 수 있는 서비스 업체에 제공하는 경우
 
-## Opt-Out Rights
+## 수집 거부 권리
 
-You can stop all collection of information by the Application easily by uninstalling it. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.
+애플리케이션을 삭제하면 애플리케이션의 모든 정보 수집을 쉽게 중단할 수 있습니다. 모바일 기기 또는 모바일 앱 마켓이나 네트워크에서 제공하는 표준 삭제 절차를 이용하면 됩니다.
 
-## Data Retention Policy
+## 데이터 보유 정책
 
-The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you'd like them to delete User Provided Data that you have provided via the Application, please contact them at eyeregulus@gmail.com and they will respond in a reasonable time.
+서비스 제공자는 이용자가 애플리케이션을 사용하는 동안과 그 이후 합리적인 기간 동안 이용자가 제공한 데이터를 보유합니다. 애플리케이션을 통해 제공한 데이터의 삭제를 원하시면 eyeregulus@gmail.com 으로 연락해 주세요. 합리적인 기간 내에 답변드립니다.
 
-## Children
+## 아동
 
-The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13.
+서비스 제공자는 13세 미만 아동에게 고의로 데이터를 요청하거나 마케팅을 하기 위해 애플리케이션을 이용하지 않습니다.
 
-The Application does not address anyone under the age of 13. The Service Provider does not knowingly collect personally identifiable information from children under 13 years of age. In the case the Service Provider discover that a child under 13 has provided personal information, the Service Provider will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact the Service Provider (eyeregulus@gmail.com) so that they will be able to take the necessary actions.
+애플리케이션은 13세 미만을 대상으로 하지 않습니다. 서비스 제공자는 13세 미만 아동의 개인 식별 정보를 고의로 수집하지 않습니다. 13세 미만 아동이 개인정보를 제공한 사실을 알게 되면 서비스 제공자는 이를 서버에서 즉시 삭제합니다. 부모 또는 보호자로서 자녀가 개인정보를 제공한 사실을 알고 계시다면, 필요한 조치를 할 수 있도록 서비스 제공자(eyeregulus@gmail.com)에게 연락해 주세요.
 
-## Security
+## 보안
 
-The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.
+서비스 제공자는 이용자 정보의 기밀성을 보호하는 데 주의를 기울입니다. 서비스 제공자는 처리하고 유지하는 정보를 보호하기 위해 물리적, 전자적, 절차적 안전장치를 제공합니다.
 
-## Changes
+## 변경
 
-This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
+이 개인정보처리방침은 어떤 이유로든 수시로 변경될 수 있습니다. 서비스 제공자는 이 페이지에 새로운 개인정보처리방침을 게시하여 변경 사항을 알립니다. 계속 사용하면 모든 변경에 동의한 것으로 간주되므로, 변경 사항이 있는지 이 방침을 정기적으로 확인하시기 바랍니다.
 
-This privacy policy is effective as of 2025-08-28
+이 개인정보처리방침은 2025-08-28부터 적용됩니다.
 
-## Your Consent
+## 이용자의 동의
 
-By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.
+애플리케이션을 사용함으로써, 이용자는 현재의 이 개인정보처리방침과 이후 개정된 내용에 따른 정보 처리에 동의하게 됩니다.
 
-## Contact Us
+## 문의
 
-If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at eyeregulus@gmail.com.
+애플리케이션을 사용하는 동안의 개인정보 보호나 처리 관행에 관해 궁금한 점이 있으시면 eyeregulus@gmail.com 으로 서비스 제공자에게 연락해 주세요.

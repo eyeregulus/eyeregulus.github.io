@@ -6,9 +6,10 @@ import PageLayout from '../layouts/PageLayout.astro';
 import SplashPageLayout from '../layouts/SplashPageLayout.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { appsSchema } from '../lib/schema';
+import { LANGS, UI, langOf } from '../i18n';
 
 export async function getStaticPaths() {
-  const posts = await getSortedPosts();
+  const posts = (await Promise.all(LANGS.map(getSortedPosts))).flat();
   const pages = await getCollection('pages');
 
   const postPaths = posts.map((post) => ({
@@ -32,9 +33,11 @@ const props = Astro.props as
   | { kind: 'page'; id: string }
   | { kind: 'page2' };
 
+const lang = langOf(Astro.url);
 let Content: any = null;
 let post: any = null;
 let page: any = null;
+let english: any = null; // { title, Content }, only on pages marked with_english
 
 if (props.kind === 'post') {
   const all = await getCollection('posts');
@@ -44,6 +47,10 @@ if (props.kind === 'post') {
   const all = await getCollection('pages');
   page = all.find((p) => p.id === props.id)!;
   Content = (await render(page)).Content;
+  if (page.data.with_english) {
+    const en = all.find((p) => p.id === `en/${page.id}`)!;
+    english = { title: en.data.title, Content: (await render(en)).Content };
+  }
 }
 ---
 
@@ -61,7 +68,7 @@ if (props.kind === 'post') {
       title={page.data.title}
       description={page.data.description}
       features={page.data.feature_row}
-      jsonLd={page.data.permalink === '/apps/' ? appsSchema() : []}
+      jsonLd={page.data.permalink.endsWith('/apps/') ? appsSchema(lang) : []}
     >
       <Content />
     </SplashPageLayout>
@@ -73,20 +80,25 @@ if (props.kind === 'post') {
     <PageLayout
       title={page.data.title}
       description={page.data.description}
-      lang={page.data.lang}
-      translation={page.data.translation}
     >
+      {english && <p lang="en" style="margin-bottom: 1.25rem"><a href="#english">English version below ↓</a></p>}
       <Content />
+      {english && (
+        <section lang="en">
+          <h2 id="english">{english.title}</h2>
+          <english.Content />
+        </section>
+      )}
     </PageLayout>
   )
 }
 
 {
   props.kind === 'page2' && (
-    <BaseLayout title="Eyeregulus">
+    <BaseLayout title="Eyeregulus" twin={null}>
       <main class="shell">
         <p class="pageintro">
-          <a href="/">Eyeregulus 홈으로 →</a>
+          <a href="/">{UI.ko.goHome}</a>
         </p>
       </main>
     </BaseLayout>

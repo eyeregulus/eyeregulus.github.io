@@ -1,116 +1,114 @@
 ---
-title: 레굴루스 차트 점성학 Privacy Policy
+title: 레굴루스 차트 점성학 개인정보처리방침
 description: "Regulus Chart Astrology 앱 개인정보처리방침."
 permalink: /privacy-regulus-chart/
 layout: single
+with_english: true
 ---
 
-레굴루스 차트 점성학 Privacy Policy
-================================
+이 개인정보처리방침은 Eyeregulus(이하 ‘서비스 제공자’)가 만든 모바일 기기용 레굴루스 차트 점성학(Regulus Chart Astrology) 앱(이하 ‘애플리케이션’)에 적용됩니다. 이 서비스는 ‘있는 그대로(AS IS)’ 제공됩니다.
 
-This privacy policy applies to the 레굴루스 차트 점성학 (Regulus Chart Astrology) app (hereby referred to as "Application") for mobile devices that was created by Eyeregulus (hereby referred to as "Service Provider"). This service is intended for use "AS IS".
+## 요약
 
-## Summary
+- **기본적으로 내담자에 대해 입력한 정보는 기기에만 남습니다.** 이름, 생년월일, 태어난 시간, 출생지, 메모, 태그는 기기 안 애플리케이션의 전용 저장소에 저장됩니다.
+- **선택 사항인 계정 동기화:** Google 또는 Apple로 로그인하기로 선택하면 차트, 폴더, 즐겨찾기, 메모가 계정(Google Cloud Firestore)에 저장되어 여러 기기에서 동기화할 수 있습니다. 로그인하지 않고도 애플리케이션을 사용할 수 있으며, 언제든지 계정을 삭제할 수 있습니다.
+- 애플리케이션은 개선을 위해 **익명 사용 통계**(어떤 화면과 기능을 사용하는지)와 **비식별 차트 통계**(예: 별자리 분포, 어떤 종류의 어스펙트가 나타나는지)를 수집합니다.
+- 수집하는 통계로는 **개인을 식별할 수 없으며**, 통계에서 생년월일이나 태어난 시간을 되살려 낼 수 없습니다.
+- **광고가 없으며**, 데이터를 광고주나 데이터 중개업체에 판매하거나 공유하지 않습니다.
 
-- **By default, the information you enter about your clients stays on your device.** Names, birth dates, birth times, birth places, notes, and tags are stored in the Application's private storage on your device.
-- **Optional account sync:** if you choose to sign in with Google or Apple, your charts, folders, favorites, and notes are stored in your account (Google Cloud Firestore) so they can be synced across your devices. You can use the Application without signing in, and you can delete your account at any time.
-- The Application collects **anonymous usage statistics** (which screens and features are used) and **de-identified chart statistics** (for example, sign distributions and which aspect types occur) to improve the Application.
-- The statistics we collect **cannot be used to identify any individual**, and it is not possible to reconstruct a birth date or birth time from them.
-- There is **no advertising**, and we do not sell or share data with advertisers or data brokers.
+## 기기에 저장되는 정보
 
-## Information Stored on Your Device
+로그인하지 않으면 다음 정보는 **기기 안 애플리케이션의 전용 저장소에만** 저장되며, 서비스 제공자나 제3자에게 절대 전송되지 않습니다.
 
-If you do not sign in, the following is stored **only in the Application's private storage on your device** and is never transmitted to the Service Provider or to any third party:
+- 내담자 이름
+- 생년월일, 태어난 시간, 출생지
+- 출생지의 좌표와 시간대
+- 작성한 메모와 태그
+- 앱 설정
 
-- Client names
-- Birth dates, birth times, and birth places
-- Coordinates and time zones associated with a birth place
-- Notes and tags you write
-- Your app settings
+이 정보는 오직 기기에서 점성 차트를 계산하고 표시하는 데에만 쓰입니다. 모든 천문 계산은 앱에 포함된 Swiss Ephemeris 데이터 파일로 기기 안에서 이루어지며, 네트워크에 접속하지 않습니다.
 
-This information is used solely on your device to calculate and display astrology charts. All astronomical calculation is performed on-device using bundled Swiss Ephemeris data files, with no network access.
+애플리케이션은 기기의 위치, 연락처, 사진, 카메라, 마이크, 전화번호, 광고 식별자에 접근하지 않습니다. 출생지는 애플리케이션에 내장된 도시 목록에서 고르며, GPS나 위치 서비스에서 얻지 않습니다.
 
-The Application does not access your device's location, contacts, photos, camera, microphone, phone number, or advertising identifiers. A birth place is chosen from a city list built into the Application; it is not obtained from GPS or any location service.
+## 선택 사항인 계정 동기화
 
-## Optional Account Sync
+로그인은 선택 사항입니다. Google 또는 Apple로 로그인하는 경우:
 
-Signing in is optional. If you sign in with Google or Apple:
+- **계정 정보:** 이메일 주소, 표시 이름, 프로필 사진(있는 경우), 그리고 Firebase Authentication(Google LLC)이 제공하는 사용자 ID.
+- **동기화 데이터:** 차트(이름, 생년월일, 태어난 시간, 출생지, 좌표, 시간대), 폴더, 즐겨찾기, 메모가 Google Cloud Firestore(Google LLC)에 저장되며, 로그인한 본인 계정만 읽고 쓸 수 있는 문서에 보관됩니다. 데이터는 전송할 때와 저장할 때 Google이 암호화합니다.
+- 이 데이터는 **오직** 기기 간에 차트를 동기화하는 데에만 쓰입니다. 분석이나 광고에 쓰지 않으며 다른 누구와도 공유하지 않습니다.
+- 기기에 이미 있던 차트를 계정에 추가하기 전에 애플리케이션이 확인을 요청합니다.
 
-- **Account information:** your email address, display name, profile photo (if any), and a user ID provided by Firebase Authentication (Google LLC).
-- **Synced data:** your charts (names, birth dates, birth times, birth places, coordinates, time zones), folders, favorites, and notes are stored in Google Cloud Firestore (Google LLC), in a document that only your signed-in account can read or write. The data is encrypted in transit and at rest by Google.
-- This data is used **only** to sync your charts between your devices. It is not used for analytics or advertising and is not shared with anyone else.
-- Before your existing on-device charts are added to your account, the Application asks for your confirmation.
+**계정 삭제:** **프로필** 탭을 열고 **계정 삭제**를 누르세요. 계정과 동기화된 모든 데이터가 즉시 삭제됩니다. 기기 자체에 있는 차트는 직접 지우거나 애플리케이션을 삭제할 때까지 남습니다. 앱 없이도 삭제를 요청할 수 있습니다: https://eyeregulus.dev/delete-account-regulus-chart/
 
-**Deleting your account:** open the **Profile** tab and tap **Delete account**. Your account and all synced data are deleted immediately; charts on the device itself remain until you delete them or uninstall the Application. You can also request deletion without the app: see https://eyeregulus.dev/delete-account-regulus-chart/ .
+## 수집하는 정보
 
-## Information We Collect
+애플리케이션이 어떻게 쓰이는지 이해하고 무엇을 개선할지 정하기 위해, 애플리케이션은 **Google Firebase Analytics**를 통해 다음 정보를 수집합니다. 어느 것도 이용자의 신원과 연결되지 않습니다.
 
-To understand how the Application is used and to decide what to improve, the Application collects the following through **Google Firebase Analytics**. None of it is linked to your identity.
+**1. 사용 통계**
 
-**1. Usage statistics**
+열어 본 화면, 사용한 기능과 그 빈도, 세션 길이, 앱 내 구매 이벤트, 앱 버전, 기기 모델, 운영체제 버전, 대략적인 지역(Google이 IP 주소로 추정한 국가 수준).
 
-Which screens are opened, which features are used and how often, session length, in-app purchase events, app version, device model, operating system version, and approximate region (country level, derived from IP address by Google).
+**2. 비식별 차트 통계**
 
-**2. De-identified chart statistics**
+이용자들이 어떤 종류의 차트를 다루는지 전체적으로 이해하기 위해, 차트에서 얻은 다음 속성을 수집합니다.
 
-Properties derived from a chart, used to understand what kinds of charts our users work with in aggregate:
+- 각 행성과 포인트의 **별자리**(별자리만 수집하며, 30도 범위일 뿐 정확한 도수는 절대 포함하지 않습니다)
+- 행성이 들어 있는 **하우스**(1~12)와 **역행** 여부
+- 원소와 특질의 균형, 음양의 균형, 차트 모양
+- 어떤 행성 사이에 어떤 주요 어스펙트가 생기는지와 대략적인 오브 범위
+- 태어난 시간을 입력했는지 여부
 
-- The zodiac **sign** of each planet and point (sign only — a 30-degree range, never the exact degree)
-- The **house** (1–12) a planet falls in, and whether it is **retrograde**
-- Element and modality balance, yin/yang balance, chart shape
-- Which major aspect types occur between which planets, and an approximate orb range
-- Whether a birth time was entered
+태어난 시간을 입력하지 않으면 하우스 위치와 상승궁은 의미가 없으므로 전송하지 않습니다.
 
-When no birth time is entered, house positions and the Ascendant are not meaningful, and are not transmitted.
+**일부러 제외하는 것:** 저희는 행성의 정확한 도수가 아니라 **별자리**(30도 범위)만 전송합니다. 달이나 상승궁처럼 빠르게 움직이는 지점의 정확한 위치는 사실상 정확한 출생 시점을 담고 있으므로 절대 전송하지 않습니다. 이름, 생년월일, 태어난 시간, 출생지, 좌표, 메모, 태그, 내담자 식별자도 절대 전송하지 않습니다.
 
-**What is deliberately excluded:** we send the **sign** (a 30-degree range), never the exact degree of a planet. Exact positions of fast-moving points such as the Moon and the Ascendant would effectively encode a precise birth moment, so they are never transmitted. Names, birth dates, birth times, birth places, coordinates, notes, tags, and any client identifier are never transmitted.
+따라서 수집된 통계로 특정인을 추적할 수 없으며, 통계에서 생년월일이나 태어난 시간을 되살려 낼 수 없습니다.
 
-As a result, the collected statistics cannot be traced back to a specific person, and a birth date or birth time cannot be reconstructed from them.
+## 제3자의 접근
 
-## Third Party Access
+애플리케이션은 위에서 설명한 익명 통계를 위해 **Google Firebase Analytics**(Google LLC)를 이용합니다. Google은 자체 개인정보처리방침에 따라 이 데이터를 처리합니다: https://policies.google.com/privacy
 
-The Application uses **Google Firebase Analytics** (Google LLC) for the anonymous statistics described above. Google processes this data as described in its own privacy policy: https://policies.google.com/privacy
+Firebase Analytics는 익명 통계를 일관되게 집계할 수 있도록 설치마다 무작위로 생성된 앱 인스턴스 식별자를 부여합니다. 이 식별자는 이름이나 계정과 연결되지 않으며, 애플리케이션을 삭제하면 초기화됩니다.
 
-Firebase Analytics assigns a randomly generated app instance identifier to each installation so that anonymous statistics can be counted consistently. This identifier is not linked to your name or to any account, and it is reset if you uninstall the Application.
+애플리케이션은 Pro 기능을 여는 일회성 앱 내 구매를 처리하기 위해 **RevenueCat**(RevenueCat, Inc.)을 이용합니다. RevenueCat은 구매를 확인하고 재설치 후에도 잠금 해제 상태를 유지하기 위해, 무작위로 생성된 앱 사용자 식별자와 Apple 또는 Google 앱 스토어의 구매·영수증 정보를 받습니다. 이용자의 이름, 출생 정보, 입력한 내담자 정보는 받지 않습니다. RevenueCat의 개인정보처리방침: https://www.revenuecat.com/privacy
 
-The Application uses **RevenueCat** (RevenueCat, Inc.) to process the one-time in-app purchase that unlocks Pro features. RevenueCat receives a randomly generated app user identifier and purchase/receipt information from Apple's or Google's app store in order to verify your purchase and keep it unlocked across reinstalls; it does not receive your name, birth information, or any client information you have entered. RevenueCat's privacy policy: https://www.revenuecat.com/privacy
+로그인하면 **Firebase Authentication**과 **Cloud Firestore**(Google LLC)가 “선택 사항인 계정 동기화”에서 설명한 대로 계정 정보와 동기화 데이터를 저장합니다.
 
-If you sign in, **Firebase Authentication** and **Cloud Firestore** (Google LLC) store your account information and synced data as described in "Optional Account Sync".
+그 밖의 어떤 제3자 서비스도 애플리케이션에서 데이터를 받지 않습니다.
 
-No other third-party service receives data from the Application.
+## 이용자의 선택
 
-## Your Choices
+- 애플리케이션을 삭제하면 모든 통계 수집을 중단할 수 있습니다.
+- 애플리케이션 안에서 해당 항목을 지우거나 애플리케이션을 삭제하여, 기기에 저장된 정보를 언제든지 삭제할 수 있습니다.
+- 수집하는 통계는 익명이며 저희가 조회할 수 있는 식별자와 연결되지 않으므로, 수집된 뒤에는 개인의 통계를 찾거나 삭제할 수 없습니다.
 
-- You can stop all statistics collection by uninstalling the Application.
-- You can delete information stored on your device at any time by deleting the corresponding entry inside the Application, or by uninstalling the Application.
-- Because the statistics we collect are anonymous and are not linked to an identifier we can look up, we are unable to locate or delete an individual person's statistics after collection.
+## 데이터 보유 정책
 
-## Data Retention Policy
+입력한 정보는 애플리케이션 안에서 해당 항목을 지우거나 애플리케이션을 삭제할 때까지 기기에 남습니다. 로그인한 경우 동기화된 데이터는 애플리케이션에서 지우거나 계정을 삭제할 때까지 계정에 보관되며, 계정을 삭제하면 즉시 없어집니다.
 
-Information you enter remains on your device until you delete the corresponding entry inside the Application or uninstall the Application. If you sign in, synced data is kept in your account until you delete it in the Application or delete your account; deleting your account removes it immediately.
+익명 통계는 프로젝트에 설정된 보유 기간에 따라 Google Firebase Analytics가 보관하며, 그 이후에는 삭제되거나 집계된 형태로만 남습니다. 데이터 처리에 관해 궁금한 점이 있으시면 eyeregulus@gmail.com 으로 서비스 제공자에게 연락하실 수 있습니다.
 
-Anonymous statistics are retained by Google Firebase Analytics according to the retention period configured for the project, after which they are deleted or retained only in aggregated form. If you have questions about data handling, you can contact the Service Provider at eyeregulus@gmail.com.
+## 아동
 
-## Children
+애플리케이션은 13세 미만을 대상으로 하지 않으며, 13세 미만 아동의 개인 식별 정보를 고의로 수집하지 않습니다. 위에서 설명한 통계는 익명이며 개인을 식별하는 데 쓰이지 않습니다. 부모 또는 보호자로서 궁금한 점이 있으시면 eyeregulus@gmail.com 으로 서비스 제공자에게 연락해 주세요.
 
-The Application does not address anyone under the age of 13 and does not knowingly collect personally identifiable information from children under 13 years of age. The statistics described above are anonymous and are not used to identify any individual. If you are a parent or guardian and have questions, please contact the Service Provider at eyeregulus@gmail.com.
+## 보안
 
-## Security
+로그인하지 않은 경우 해당 정보의 기밀성은 기기의 보안에 달려 있습니다. 서비스 제공자는 화면 잠금이나 이에 준하는 방법으로 기기를 보호하시기를 권합니다.
 
-If you do not sign in, the confidentiality of that information depends on the security of your device. The Service Provider recommends that you protect your device with a screen lock or equivalent measure.
+내담자의 정보를 입력하는 상담자라면, 본인에게 적용되는 법률에 따라 내담자의 정보를 적절히 다룰 책임이 본인에게 있다는 점을 유의해 주세요.
 
-If you are a practitioner who enters information about clients, please note that you are responsible for handling your clients' information appropriately under the laws that apply to you.
+## 변경
 
-## Changes
+이 개인정보처리방침은 어떤 이유로든 수시로 변경될 수 있습니다. 서비스 제공자는 이 페이지에 새로운 개인정보처리방침을 게시하여 변경 사항을 알립니다. 계속 사용하면 모든 변경에 동의한 것으로 간주되므로, 변경 사항이 있는지 이 방침을 정기적으로 확인하시기 바랍니다.
 
-This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
+이 개인정보처리방침은 2026-12-08부터 적용됩니다.
 
-This privacy policy is effective as of 2026-12-08
+## 이용자의 동의
 
-## Your Consent
+애플리케이션을 사용함으로써, 이용자는 현재의 이 개인정보처리방침과 이후 개정된 내용에 따른 정보 처리에 동의하게 됩니다.
 
-By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.
+## 문의
 
-## Contact Us
-
-If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at eyeregulus@gmail.com.
+애플리케이션을 사용하는 동안의 개인정보 보호나 처리 관행에 관해 궁금한 점이 있으시면 eyeregulus@gmail.com 으로 서비스 제공자에게 연락해 주세요.

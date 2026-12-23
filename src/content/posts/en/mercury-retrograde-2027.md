@@ -1,10 +1,16 @@
 ---
+date: 2026-12-23
 title: "Mercury Retrograde 2027: Exact Dates and Times"
 description: "Mercury is retrograde three times in 2027: February 9 to March 3, June 10 to July 4, and October 7 to 28. Exact times in ET and UTC, shadow periods, and other planets."
-permalink: /en/mercury-retrograde-2027/
-layout: single
-lang: en
-translation: /현대점성학 공통/mercury-retrograde-2027/
+categories:
+  - Astrology in Practice
+tags:
+  - Mercury retrograde
+  - "2027"
+  - Planetary retrogrades
+  - Timing
+  - Astrology
+  - Void of course
 ---
 Mercury goes retrograde **three times** in 2027. The first one starts on **February 9**.
 

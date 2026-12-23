@@ -1,5 +1,6 @@
 ---
 import { AUTHOR, categorySlug } from '../consts';
+import { UI, langOf, localPath } from '../i18n';
 import { getSortedPosts } from '../lib/posts';
 
 interface Props {
@@ -7,7 +8,8 @@ interface Props {
 }
 const { activeCategory } = Astro.props;
 
-const posts = await getSortedPosts();
+const lang = langOf(Astro.url);
+const posts = await getSortedPosts(lang);
 const counts = new Map<string, number>();
 for (const p of posts) {
   for (const c of p.data.categories) counts.set(c, (counts.get(c) ?? 0) + 1);
@@ -16,15 +18,15 @@ const categories = [...counts.keys()].sort((a, b) => a.localeCompare(b, 'ko'));
 ---
 
 <aside class="side">
-  <a href="/" class="side__author">{AUTHOR.name}</a>
-  <p class="side__bio">사자의 눈으로 세상을 헤아린다.</p>
+  <a href={localPath('/', lang)} class="side__author">{AUTHOR.name}</a>
+  <p class="side__bio">{UI[lang].tagline}.</p>
 
   <p class="side__label">Categories</p>
   <div class="side__list">
     {
       categories.map((name) => (
         <a
-          href={`/categories/${categorySlug(name)}/`}
+          href={localPath(`/categories/${categorySlug(name)}/`, lang)}
           aria-current={name === activeCategory ? 'page' : undefined}
         >
           {name} <span class="c">{counts.get(name)}</span>

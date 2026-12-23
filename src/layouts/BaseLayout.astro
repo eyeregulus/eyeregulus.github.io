@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
-import { SITE, GOATCOUNTER_CODE, encodeHref } from '../consts';
+import { SITE, GOATCOUNTER_CODE } from '../consts';
+import { UI, langOf, twinPath } from '../i18n';
 import { siteSchema } from '../lib/schema';
 import Masthead from '../components/Masthead.astro';
 import Footer from '../components/Footer.astro';
@@ -12,25 +13,24 @@ interface Props {
   ogType?: 'website' | 'article';
   publishedTime?: string;
   modifiedTime?: string;
-  isHome?: boolean;
-  /** Page language; the site is Korean unless a page says otherwise. */
-  lang?: string;
-  /** Path of this page in the other language. */
-  translation?: string;
+  /** This page in the other language. Leave out for the usual case (the same path
+   *  with /en/ added or removed); null = not translated. */
+  twin?: string | null;
   /** Extra JSON-LD objects for this page (BlogPosting, SoftwareApplication…). */
   jsonLd?: Record<string, unknown>[];
 }
 
+const lang = langOf(Astro.url);
+const t = UI[lang];
+
 const {
   title,
-  description = SITE.description,
+  description = t.siteDescription,
   ogImage,
   ogType = 'website',
   publishedTime,
   modifiedTime,
-  isHome = false,
-  lang = SITE.locale,
-  translation,
+  twin = twinPath(Astro.url.pathname, lang),
   jsonLd = [],
 } = Astro.props;
 
@@ -39,14 +39,31 @@ const seoTitle = title.includes(SITE.title)
   ? title
   : `${title} ${SITE.titleSeparator} ${SITE.title}`;
 const ogImageAbs = new URL(ogImage ?? SITE.defaultOgImage, SITE.url).href;
-const translationUrl = translation && new URL(encodeHref(translation), SITE.url).href;
-const schemas = [...siteSchema(), ...jsonLd];
+const schemas = [...siteSchema(lang), ...jsonLd];
 ---
 
 <!doctype html>
-<html lang={lang}>
+<html lang={t.htmlLang} data-twin={twin}>
   <head>
     <meta charset="utf-8" />
+
+    <!-- A click on 한/EN is remembered for the next visit. It only acts on arrival from
+         outside; inside the site every link already stays in its language, and Back must
+         work. Never guessed from the browser: search engines must get the address they asked for. -->
+    <script is:inline>
+      (function () {
+        var root = document.documentElement, want;
+        try { want = localStorage.getItem('lang'); } catch (e) {}
+        var nav = performance.getEntriesByType('navigation')[0];
+        var arrived = document.referrer.indexOf(location.origin + '/') !== 0 && !(nav && nav.type === 'back_forward');
+        if (arrived && want && want !== root.lang.slice(0, 2) && root.dataset.twin)
+          location.replace(root.dataset.twin + location.search);
+        document.addEventListener('click', function (e) {
+          var a = e.target.closest('.lang a');
+          if (a) try { localStorage.setItem('lang', a.hreflang); } catch (e) {}
+        });
+      })();
+    </script>
 
     <!-- Google Tag Manager -->
     <script is:inline>
@@ -72,7 +89,7 @@ const schemas = [...siteSchema(), ...jsonLd];
     />
 
     <meta property="og:type" content={ogType} />
-    <meta property="og:locale" content={lang === 'en' ? 'en_US' : SITE.ogLocale} />
+    <meta property="og:locale" content={t.ogLocale} />
     <meta property="og:site_name" content={SITE.title} />
     <meta property="og:title" content={title} />
     <meta property="og:url" content={canonical} />
@@ -95,18 +112,20 @@ const schemas = [...siteSchema(), ...jsonLd];
     <meta name="twitter:image" content={ogImageAbs} />
 
     <link rel="canonical" href={canonical} />
-    {translationUrl && (
+    {twin && (
       <>
-        <link rel="alternate" hreflang={lang === 'en' ? 'en' : 'ko'} href={canonical} />
-        <link rel="alternate" hreflang={lang === 'en' ? 'ko' : 'en'} href={translationUrl} />
+        <link rel="alternate" hreflang={lang} href={canonical} />
+        <link rel="alternate" hreflang={lang === 'en' ? 'ko' : 'en'} href={new URL(twin, SITE.url).href} />
       </>
     )}
-    <link
-      href="/feed.xml"
-      type="application/atom+xml"
-      rel="alternate"
-      title={`${SITE.title} Feed`}
-    />
+    {lang === 'ko' && (
+      <link
+        href="/feed.xml"
+        type="application/atom+xml"
+        rel="alternate"
+        title={`${SITE.title} Feed`}
+      />
+    )}
     <link rel="sitemap" href="/sitemap-index.xml" />
 
     {
@@ -144,7 +163,7 @@ const schemas = [...siteSchema(), ...jsonLd];
         style="display:none;visibility:hidden"></iframe></noscript
     >
 
-    <Masthead lang={lang} translation={translation} />
+    <Masthead twin={twin} />
 
     <slot />
 

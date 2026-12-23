@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Sidebar from '../../../components/Sidebar.astro';
+import ArchiveSingle from '../../../components/ArchiveSingle.astro';
+import { getSortedPosts, categorySlug, type Post } from '../../../lib/posts';
+import { CATEGORY_DESC } from '../../../consts';
+import { LANGS, UI, langOf } from '../../../i18n';
+
+export async function getStaticPaths() {
+  const byCat = new Map<string, Post[]>();
+  const langsOf = new Map<string, Set<string>>();
+  const out: { params: { lang?: string; slug: string }; props: { name: string } }[] = [];
+  for (const lang of LANGS) {
+    for (const p of await getSortedPosts(lang)) {
+      for (const c of p.data.categories) {
+        if (!byCat.has(c)) {
+          byCat.set(c, []);
+          const slug = categorySlug(c);
+          out.push({ params: { lang: lang === 'en' ? 'en' : undefined, slug }, props: { name: c } });
+          langsOf.set(slug, (langsOf.get(slug) ?? new Set()).add(lang));
+        }
+        byCat.get(c)!.push(p);
+      }
+    }
+  }
+  return out.map(({ params, props: { name } }) => {
+    const catPosts = byCat.get(name)!;
+    const pinned = catPosts.filter((p) => p.data.pinned);
+    const regular = catPosts.filter((p) => !p.data.pinned);
+    return {
+      params,
+      props: { name, posts: [...pinned, ...regular], translated: langsOf.get(params.slug)!.size > 1 },
+    };
+  });
+}
+
+const { name, posts, translated } = Astro.props;
+const desc =
+  (CATEGORY_DESC[name] ? CATEGORY_DESC[name] + ' — ' : '') +
+  UI[langOf(Astro.url)].categoryDescription(name, posts.length);
+---
+
+<BaseLayout title={name} description={desc} twin={translated ? undefined : null}>
+  <div class="shell shell--split">
+    <Sidebar activeCategory={name} />
+    <main>
+      <h1 class="page-title">{name}</h1>
+      <div class="list">
+        {posts.map((post) => <ArchiveSingle post={post} />)}
+      </div>
+    </main>
+  </div>
+</BaseLayout>

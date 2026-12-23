@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { SITE } from '../consts';
+import { UI } from '../i18n';
 import { getSortedPosts, postPath, excerptText } from '../lib/posts';
 
 function xmlEscape(s: string): string {
@@ -23,7 +24,7 @@ function rfc822(d: Date): string {
 }
 
 export const GET: APIRoute = async () => {
-  const posts = (await getSortedPosts()).slice(0, 10);
+  const posts = (await getSortedPosts('ko')).slice(0, 10);
   const lastBuild = posts[0] ? rfc822(posts[0].data.date) : '';
 
   const items = posts
@@ -44,7 +45,7 @@ export const GET: APIRoute = async () => {
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>${xmlEscape(SITE.name)}</title>
-    <description>${xmlEscape(SITE.description)}</description>
+    <description>${xmlEscape(UI.ko.siteDescription)}</description>
     <link>${SITE.url}</link>
     <atom:link href="${SITE.url}/feed.xml" rel="self" type="application/rss+xml" />
 	<lastBuildDate>${lastBuild}</lastBuildDate>

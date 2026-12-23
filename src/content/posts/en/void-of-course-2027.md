@@ -1,10 +1,16 @@
 ---
+date: 2026-12-24
 title: "Void of Course Moon 2027: Every Date and Time"
 description: "Void of course Moon calendar for 2027, month by month. Start and end times in Eastern Time for all 160 voids, how long each one lasts, and the sign the Moon enters next."
-permalink: /en/void-of-course-2027/
-layout: single
-lang: en
-translation: /현대점성학 공통/void-of-course-2027/
+categories:
+  - Astrology in Practice
+tags:
+  - Void of course
+  - Void of course calendar
+  - "2027"
+  - Timing
+  - Astrology
+  - Moon
 ---
 The Moon goes void of course **160 times** in 2027. All times below are **Eastern Time** (New York), with daylight saving time already applied.
 

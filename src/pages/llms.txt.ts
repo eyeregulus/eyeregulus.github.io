@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { SITE, YOUTUBE_URL, X_URL, APPS, PROFILE } from '../consts';
+import { UI } from '../i18n';
 import {
   getSortedPosts,
   postHref,
@@ -9,23 +10,25 @@ import {
 import { getCollection } from 'astro:content';
 
 export const GET: APIRoute = async () => {
-  const posts = await getSortedPosts();
-  const pages = await getCollection('pages');
+  const posts = await getSortedPosts('ko');
+  const postsEn = await getSortedPosts('en');
+  const pages = await getCollection('pages', (p) => !p.id.startsWith('en/'));
 
   const line = (title: string, url: string, note?: string) =>
     `- [${title}](${SITE.url}${url})${note ? `: ${note}` : ''}`;
 
-  const postLines = posts
-    .map((p) => {
-      const cat = p.data.categories[0];
-      const note = p.data.description ?? excerptText(p, 120);
-      return line(
-        `${cat ? `${cat} — ` : ''}${p.data.title}`,
-        postHref(p),
-        note,
-      );
-    })
-    .join('\n');
+  const toLines = (list: typeof posts) =>
+    list
+      .map((p) => {
+        const cat = p.data.categories[0];
+        const note = p.data.description ?? excerptText(p, 120);
+        return line(
+          `${cat ? `${cat} — ` : ''}${p.data.title}`,
+          postHref(p),
+          note,
+        );
+      })
+      .join('\n');
 
   const cats = new Set<string>();
   posts.forEach((p) => p.data.categories.forEach((c) => cats.add(c)));
@@ -40,25 +43,28 @@ export const GET: APIRoute = async () => {
 
   const appLines = APPS.map(
     (a) =>
-      `- ${a.name}: ${a.desc} (${a.links
-        .filter((l) => l.url.startsWith('http'))
+      `- ${a.name}: ${a.desc.ko} (${a.stores
         .map((l) => `${l.label} ${l.url}`)
         .join(', ')})${a.sweph ? ' — 천체 계산: SWISS EPHEMERIS (정식 Professional License)' : ''}`,
   ).join('\n');
 
   const body = `# ${SITE.title} (아이레굴루스)
 
-> ${SITE.description}
-> 운영자 1인의 현대점성학·수비학 블로그. 모든 글은 한국어이며 직접 쓴 1차 콘텐츠입니다.
+> ${UI.ko.siteDescription}
+> 운영자 1인의 현대점성학·수비학 블로그. 직접 쓴 1차 콘텐츠이며, 한국어와 영어(${SITE.url}/en/)로 볼 수 있습니다.
 
 ## 시작점
 
 - 공식 링크 모음(Linktree 대체): ${SITE.url}/links/
-- 운영자: ${PROFILE.displayName} — ${PROFILE.summary}
+- 운영자: ${PROFILE.displayName} — ${UI.ko.summary}
 
 ## 글
 
-${postLines}
+${toLines(posts)}
+
+## Posts in English
+
+${toLines(postsEn)}
 
 ## 카테고리
 

@@ -1,22 +1,20 @@
 ---
-title: 보이드 오브 코스 Terms & Conditions
+title: 보이드 오브 코스 이용약관
 description: "Void of Course(보이드 오브 코스) 앱 이용약관."
 permalink: /terms-void-of-course/
 layout: single
+with_english: true
 ---
 
-보이드 오브 코스 Terms & Conditions
-================================
+앱을 내려받거나 사용하면 이 약관이 자동으로 적용됩니다. 따라서 앱을 사용하기 전에 약관을 주의 깊게 읽어 주시기 바랍니다. 앱, 앱의 일부 또는 당사의 상표를 어떤 방식으로도 복사하거나 수정할 수 없습니다. 앱의 소스 코드를 추출하려고 시도해서는 안 되며, 앱을 다른 언어로 번역하거나 파생 버전을 만들어서도 안 됩니다. 앱 자체와 앱에 관련된 모든 상표권, 저작권, 데이터베이스권 및 그 밖의 지식재산권은 Eyeregulus에 있습니다.
 
-By downloading or using the app, these terms will automatically apply to you – you should make sure therefore that you read them carefully before using the app. You’re not allowed to copy, or modify the app, any part of the app, or our trademarks in any way. You’re not allowed to attempt to extract the source code of the app, and you also shouldn’t try to translate the app into other languages, or make derivative versions. The app itself, and all the trade marks, copyright, database rights and other intellectual property rights related to it, still belong to Eyeregulus.
+Eyeregulus는 앱이 최대한 유용하고 효율적이도록 노력합니다. 이를 위해 언제든지 어떤 이유로든 앱을 변경하거나 서비스에 요금을 부과할 권리를 보유합니다. 무엇에 대한 비용인지 명확히 알리지 않고 앱이나 서비스에 요금을 청구하는 일은 없습니다.
 
-Eyeregulus is committed to ensuring that the app is as useful and efficient as possible. For that reason, we reserve the right to make changes to the app or to charge for its services, at any time and for any reason. We will never charge you for the app or its services without making it very clear to you exactly what you’re paying for.
+보이드 오브 코스 앱은 서비스를 제공하기 위해 이용자가 제공한 개인 데이터를 저장하고 처리합니다. 휴대폰과 앱 접근을 안전하게 지키는 것은 이용자의 책임입니다. 따라서 기기의 공식 운영체제가 적용한 소프트웨어 제한을 없애는 탈옥이나 루팅은 하지 않으시기를 권합니다. 휴대폰이 악성코드, 바이러스, 악성 프로그램에 취약해지고 보안 기능이 손상될 수 있으며, 보이드 오브 코스 앱이 제대로 작동하지 않거나 전혀 작동하지 않을 수 있습니다.
 
-The 보이드 오브 코스 app stores and processes personal data that you have provided to us, in order to provide our Service. It’s your responsibility to keep your phone and access to the app secure. We therefore recommend that you do not jailbreak or root your phone, which is the process of removing software restrictions and limitations imposed by the official operating system of your device. It could make your phone vulnerable to malware/viruses/malicious programs, compromise your phone’s security features and it could mean that the 보이드 오브 코스 app won’t work properly or at all.
+앱은 자체 이용약관을 가진 제3자 서비스를 이용합니다.
 
-The app does use third party services that declare their own Terms and Conditions.
-
-Link to Terms and Conditions of third party service providers used by the app
+앱이 이용하는 제3자 서비스 제공업체의 이용약관 링크
 
 *   [Google Play Services](https://policies.google.com/terms)
 *   [AdMob](https://developers.google.com/admob/terms)
@@ -24,22 +22,22 @@ Link to Terms and Conditions of third party service providers used by the app
 *   [Firebase Crashlytics](https://firebase.google.com/terms/crashlytics)
 *   [Facebook](https://www.facebook.com/legal/terms/plain_text_terms)
 
-You should be aware that there are certain things that Eyeregulus will not take responsibility for. Certain functions of the app will require the app to have an active internet connection. The connection can be Wi-Fi, or provided by your mobile network provider, but Eyeregulus cannot take responsibility for the app not working at full functionality if you don’t have access to Wi-Fi, and you don’t have any of your data allowance left.
+Eyeregulus가 책임지지 않는 사항이 있다는 점을 알아 두시기 바랍니다. 앱의 일부 기능은 인터넷 연결이 필요합니다. 연결은 Wi-Fi일 수도 있고 이동통신사가 제공하는 것일 수도 있지만, Wi-Fi를 사용할 수 없고 남은 데이터도 없어 앱의 기능을 모두 사용할 수 없는 경우 Eyeregulus는 책임지지 않습니다.
 
-If you’re using the app outside of an area with Wi-Fi, you should remember that your terms of the agreement with your mobile network provider will still apply. As a result, you may be charged by your mobile provider for the cost of data for the duration of the connection while accessing the app, or other third party charges. In using the app, you’re accepting responsibility for any such charges, including roaming data charges if you use the app outside of your home territory (i.e. region or country) without turning off data roaming. If you are not the bill payer for the device on which you’re using the app, please be aware that we assume that you have received permission from the bill payer for using the app.
+Wi-Fi가 없는 곳에서 앱을 사용하는 경우에도 이동통신사와 맺은 계약 조건이 그대로 적용됩니다. 따라서 앱에 접속해 있는 동안 발생한 데이터 요금이나 그 밖의 제3자 요금이 이동통신사를 통해 청구될 수 있습니다. 앱을 사용함으로써 이용자는 이러한 요금에 대한 책임을 받아들이게 되며, 여기에는 데이터 로밍을 끄지 않고 본국(지역 또는 국가) 밖에서 앱을 사용할 때 발생하는 로밍 데이터 요금도 포함됩니다. 앱을 사용하는 기기의 요금을 내는 사람이 본인이 아니라면, 요금을 내는 사람에게 앱 사용을 허락받은 것으로 간주합니다.
 
-Along the same lines, Eyeregulus cannot always take responsibility for the way you use the app i.e. You need to make sure that your device stays charged – if it runs out of battery and you can’t turn it on to avail the Service, Eyeregulus cannot accept responsibility.
+같은 맥락에서 Eyeregulus는 이용자가 앱을 사용하는 방식에 대해 항상 책임질 수는 없습니다. 예를 들어 기기의 충전 상태는 이용자가 유지해야 하며, 배터리가 방전되어 기기를 켤 수 없어 서비스를 이용하지 못한 경우 Eyeregulus는 책임지지 않습니다.
 
-With respect to Eyeregulus’s responsibility for your use of the app, when you’re using the app, it’s important to bear in mind that although we endeavour to ensure that it is updated and correct at all times, we do rely on third parties to provide information to us so that we can make it available to you. Eyeregulus accepts no liability for any loss, direct or indirect, you experience as a result of relying wholly on this functionality of the app.
+이용자의 앱 사용에 대한 Eyeregulus의 책임과 관련하여, 당사는 앱이 항상 최신 상태로 정확하게 유지되도록 노력하지만 이용자에게 제공하는 정보를 제3자에게 의존한다는 점을 기억해 주시기 바랍니다. 앱의 이 기능에 전적으로 의존하여 발생한 직접적 또는 간접적 손실에 대해 Eyeregulus는 책임지지 않습니다.
 
-At some point, we may wish to update the app. The app is currently available on Android – the requirements for system(and for any additional systems we decide to extend the availability of the app to) may change, and you’ll need to download the updates if you want to keep using the app. Eyeregulus does not promise that it will always update the app so that it is relevant to you and/or works with the Android version that you have installed on your device. However, you promise to always accept updates to the application when offered to you, We may also wish to stop providing the app, and may terminate use of it at any time without giving notice of termination to you. Unless we tell you otherwise, upon any termination, (a) the rights and licenses granted to you in these terms will end; (b) you must stop using the app, and (if needed) delete it from your device.
+언젠가 앱을 업데이트할 수 있습니다. 앱은 현재 Android에서 사용할 수 있으며, 이 시스템(그리고 앱 제공을 확대하기로 결정하는 다른 시스템)의 요구 사항은 바뀔 수 있습니다. 앱을 계속 사용하려면 업데이트를 내려받아야 합니다. Eyeregulus는 앱이 항상 이용자에게 적합하도록, 또는 기기에 설치된 Android 버전에서 작동하도록 업데이트할 것을 약속하지 않습니다. 다만 이용자는 업데이트가 제공될 때 이를 항상 받아들이기로 약속합니다. 당사는 앱 제공을 중단할 수도 있으며, 이용자에게 종료를 통지하지 않고 언제든지 앱 사용을 종료할 수 있습니다. 별도로 알리지 않는 한, 종료 시 (a) 이 약관에서 이용자에게 부여된 권리와 라이선스는 끝나며, (b) 이용자는 앱 사용을 중단하고 필요한 경우 기기에서 삭제해야 합니다.
 
-## Changes to This Terms and Conditions
+## 이용약관의 변경
 
-We may update our Terms and Conditions from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Terms and Conditions on this page.
+이용약관은 수시로 변경될 수 있습니다. 따라서 변경 사항이 있는지 이 페이지를 주기적으로 확인하시기 바랍니다. 변경 사항은 이 페이지에 새로운 이용약관을 게시하여 알립니다.
 
-These terms and conditions are effective as of 2025-08-28
+이 이용약관은 2025-08-28부터 적용됩니다.
 
-## Contact Us
+## 문의
 
-If you have any questions or suggestions about our Terms and Conditions, do not hesitate to contact us at eyeregulus@gmail.com.
+이용약관에 관해 궁금한 점이나 제안이 있으시면 언제든지 eyeregulus@gmail.com 으로 연락해 주세요.

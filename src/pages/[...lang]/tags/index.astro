@@ -1,11 +1,19 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import Sidebar from '../../components/Sidebar.astro';
-import ArchiveSingle from '../../components/ArchiveSingle.astro';
-import { getSortedPosts } from '../../lib/posts';
-import { slugify } from '../../consts';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Sidebar from '../../../components/Sidebar.astro';
+import ArchiveSingle from '../../../components/ArchiveSingle.astro';
+import { getSortedPosts } from '../../../lib/posts';
+import { slugify } from '../../../consts';
+import { UI, langOf } from '../../../i18n';
 
-const posts = await getSortedPosts();
+export const getStaticPaths = () => [
+  { params: { lang: undefined } },
+  { params: { lang: 'en' } },
+];
+
+const lang = langOf(Astro.url);
+const t = UI[lang];
+const posts = await getSortedPosts(lang);
 
 const chronological = [...posts].reverse();
 const firstSeen = new Map<string, number>();
@@ -35,11 +43,11 @@ const entries = [...tagMap.entries()]
   );
 ---
 
-<BaseLayout title="태그" description="아이레굴루스 글을 태그별로 모아봅니다.">
+<BaseLayout title={t.tags} description={t.tagsDescription}>
   <div class="shell shell--split">
     <Sidebar />
     <main>
-      <h1 class="page-title" id="page-title">태그</h1>
+      <h1 class="page-title" id="page-title">{t.tags}</h1>
 
       <p class="tags" style="margin-top:0;border:0;padding-top:0">
         {entries.map((e) => <a href={`#${e.slug}`} set:text={`${e.name} ${e.count}`} />)}

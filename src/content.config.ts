@@ -43,8 +43,6 @@ const posts = defineCollection({
     categories: z.array(z.string()).default([]),
     tags: z.array(z.string()).default([]),
     pinned: z.boolean().default(false),
-    /** Path of the English version; shows the 한/EN switch in the masthead. */
-    translation: z.string().optional(),
     feature_row: z.array(featureItem).optional(),
   }),
 });
@@ -58,9 +56,9 @@ const pages = defineCollection({
   schema: z.object({
     title: z.string(),
     permalink: z.string(),
-    lang: z.enum(['ko-KR', 'en']).default('ko-KR'),
-    /** Path of the same page in the other language. */
-    translation: z.string().optional(),
+    /** Print the English version under the Korean one. For the legal pages: the
+     *  stores and the apps open the Korean address, whatever the reader's language. */
+    with_english: z.boolean().default(false),
     description: z.string().optional(),
     layout: z.enum(['single', 'splash']).default('single'),
     overlay_image: z.string().optional(),
