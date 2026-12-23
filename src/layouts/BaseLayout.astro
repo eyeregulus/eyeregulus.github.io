@@ -13,6 +13,8 @@ interface Props {
   publishedTime?: string;
   modifiedTime?: string;
   isHome?: boolean;
+  /** Page language; the site is Korean unless a page says otherwise. */
+  lang?: string;
   /** Extra JSON-LD objects for this page (BlogPosting, SoftwareApplication…). */
   jsonLd?: Record<string, unknown>[];
 }
@@ -25,6 +27,7 @@ const {
   publishedTime,
   modifiedTime,
   isHome = false,
+  lang = SITE.locale,
   jsonLd = [],
 } = Astro.props;
 
@@ -37,7 +40,7 @@ const schemas = [...siteSchema(), ...jsonLd];
 ---
 
 <!doctype html>
-<html lang={SITE.locale}>
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
 
@@ -65,7 +68,7 @@ const schemas = [...siteSchema(), ...jsonLd];
     />
 
     <meta property="og:type" content={ogType} />
-    <meta property="og:locale" content={SITE.ogLocale} />
+    <meta property="og:locale" content={lang === 'en' ? 'en_US' : SITE.ogLocale} />
     <meta property="og:site_name" content={SITE.title} />
     <meta property="og:title" content={title} />
     <meta property="og:url" content={canonical} />

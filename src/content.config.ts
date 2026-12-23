@@ -56,6 +56,7 @@ const pages = defineCollection({
   schema: z.object({
     title: z.string(),
     permalink: z.string(),
+    lang: z.enum(['ko-KR', 'en']).default('ko-KR'),
     description: z.string().optional(),
     layout: z.enum(['single', 'splash']).default('single'),
     overlay_image: z.string().optional(),

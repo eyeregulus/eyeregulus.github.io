@@ -5,11 +5,12 @@ interface Props {
   title: string;
   description?: string;
   ogImage?: string;
+  lang?: string;
 }
-const { title, description, ogImage } = Astro.props;
+const { title, description, ogImage, lang } = Astro.props;
 ---
 
-<BaseLayout title={title} description={description} ogImage={ogImage}>
+<BaseLayout title={title} description={description} ogImage={ogImage} lang={lang}>
   <main class="shell">
     <h1 class="page-title">{title}</h1>
     <div class="prose">
