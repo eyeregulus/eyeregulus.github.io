@@ -93,7 +93,7 @@ hr {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  gap: 1.5rem;
+  gap: clamp(0.9rem, 4vw, 1.5rem);
   flex-wrap: wrap;
 }
 
@@ -107,7 +107,8 @@ hr {
 
 .masthead nav {
   display: flex;
-  gap: 1.5rem;
+  align-items: center;
+  gap: clamp(0.9rem, 4vw, 1.5rem);
   font-size: 0.9rem;
 }
 .masthead nav a {
@@ -117,9 +118,30 @@ hr {
 .masthead nav a[aria-current] {
   color: var(--head);
 }
+/* 태극기 = 한국어, 성조기 = 영어. 지금 보는 언어에 금색 테두리.
+   (국기 이모지는 윈도우에서 'KR' 글자로 나와서 그림 파일을 쓴다) */
 .masthead .lang {
-  color: var(--dim);
-  white-space: nowrap;
+  display: flex;
+  gap: 0.35rem;
+}
+.lang a {
+  padding: 0.5rem 0.25rem; /* 손가락으로 누르기 쉽게 */
+  margin: -0.5rem 0;
+}
+.lang img {
+  display: block;
+  width: 27px;
+  height: 18px;
+  border-radius: 2px;
+  opacity: 0.8;
+}
+.lang a:hover img {
+  opacity: 1;
+}
+.lang a[aria-current] img {
+  opacity: 1;
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
 }
 
 /* ---------- shell ---------- */

@@ -8,7 +8,7 @@
 npm install
 npm run dev      # http://localhost:4321
 npm run build    # -> dist/
-npm run check    # 빌드 뒤 한/EN 점검: 짝 페이지, 영어 화면에 남은 한글, 깨진 링크
+npm run check    # 빌드 뒤 한국어/영어 점검: 짝 페이지, 영어 화면에 남은 한글, 깨진 링크
 npm run preview  # 빌드 결과 미리보기
 ```
 
@@ -35,12 +35,12 @@ Node 20+ 필요. Ruby / Bundler 불필요.
 
 ## 한국어 / 영어
 
-모든 페이지 오른쪽 위에 **한 / EN** 이 있고, 누르면 그 페이지의 다른 언어판으로 간다.
+모든 페이지 오른쪽 위에 **태극기 / 성조기** 가 있고, 누르면 그 페이지의 다른 언어판으로 간다.
 주소가 `/en/` 으로 시작하면 영어, 아니면 한국어다. 판정은 `src/i18n.ts` 한 곳에서만 한다.
 
 - 새 글: `posts/foo.md`(한국어) 와 `posts/en/foo.md`(영어) 를 같이 만든다. 버튼은 저절로 이어진다.
 - 영어판의 내부 링크는 `/en/...` 으로 쓴다.
-- 영어판이 없는 글은 EN 이 영어 홈으로 가고, `npm run check` 가 `not translated` 로 알려준다.
+- 영어판이 없는 글은 성조기가 영어 홈으로 가고, `npm run check` 가 `not translated` 로 알려준다.
 - 앱 약관·개인정보·계정 삭제 페이지는 스토어와 앱이 한국어 주소를 열기 때문에
   `with_english: true` 로 한국어 아래에 영어판을 함께 보여준다.
 

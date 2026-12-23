@@ -1,4 +1,4 @@
-// 한/EN 점검: 모든 페이지에 스위치가 있고 짝이 서로를 가리키는지, 영어 화면에 한글이
+// 한국어/영어 점검: 모든 페이지에 국기 버튼이 있고 짝이 서로를 가리키는지, 영어 화면에 한글이
 // 남지 않았는지, 영어 화면의 링크가 한국어 쪽으로 새지 않는지, 깨진 링크가 없는지 본다.
 //   npm run build && npm run check
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
@@ -21,7 +21,7 @@ for (const [path, html] of pages) {
 
   const [bar = ''] = html.match(/<span class="lang"[\s\S]*?<\/span>/) ?? [];
   const [ko, en] = links(bar);
-  if (!pages.has(ko) || !pages.has(en)) bad(`한/EN switch is missing or broken (${ko}, ${en})`);
+  if (!pages.has(ko) || !pages.has(en)) bad(`language switch is missing or broken (${ko}, ${en})`);
 
   const twin = html.match(/<html[^>]* data-twin="([^"]*)"/)?.[1];
   if (!twin) {

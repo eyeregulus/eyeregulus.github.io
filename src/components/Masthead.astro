@@ -3,7 +3,7 @@ import { MAIN_NAV } from '../consts';
 import { langOf, localPath } from '../i18n';
 
 interface Props {
-  /** This page in the other language; null sends 한/EN to the other home page. */
+  /** This page in the other language; null sends the flag to the other home page. */
   twin: string | null;
 }
 const { twin } = Astro.props;
@@ -34,9 +34,8 @@ const en = lang === 'en' ? path : (twin ?? '/en/');
         )
       }
       <span class="lang">
-        <a href={ko} hreflang="ko" lang="ko" aria-label="한국어" aria-current={lang === 'ko' ? 'page' : undefined}>한</a>
-        {' / '}
-        <a href={en} hreflang="en" lang="en" aria-label="English" aria-current={lang === 'en' ? 'page' : undefined}>EN</a>
+        <a href={ko} hreflang="ko" lang="ko" aria-label="한국어" title="한국어" aria-current={lang === 'ko' ? 'page' : undefined}><img src="/assets/images/flags/kr.svg" alt="" width="27" height="18" /></a>
+        <a href={en} hreflang="en" lang="en" aria-label="English" title="English" aria-current={lang === 'en' ? 'page' : undefined}><img src="/assets/images/flags/us.svg" alt="" width="27" height="18" /></a>
       </span>
     </nav>
   </div>
