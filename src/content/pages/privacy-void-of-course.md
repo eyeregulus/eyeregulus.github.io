@@ -73,10 +73,11 @@ Google이 이 정보를 이용하는 방식: https://policies.google.com/technol
 
 - **Google(Firebase Analytics, AdMob):** 위에서 설명한 사용 통계와 광고 정보. 새 버전이 있는지 확인하는 데 Firebase Remote Config도 이용합니다. https://policies.google.com/privacy
 - **RevenueCat:** 앱 내 구매를 확인하고 재설치 후에도 등급을 유지하기 위해, 무작위로 생성된 사용자 식별자, 앱 스토어의 구매·영수증 정보, IP 주소로 추정한 국가를 받습니다. 이름이나 출생 정보는 받지 않습니다. https://www.revenuecat.com/privacy
-- **Google Play와 Apple App Store:** 결제와 환불을 직접 처리합니다. 서비스 제공자는 카드 번호 같은 결제 수단 정보를 받지 않습니다.
+- **Shorebird:** 애플리케이션의 작은 수정 사항을 내려받기 위해 앱 번호와 버전, 패치 번호, 운영체제와 CPU 종류, 설치마다 무작위로 생성된 식별자를 받습니다. https://shorebird.dev/privacy/
+- **Google Play와 Apple App Store:** 결제와 환불을 직접 처리하며, 새 버전이 있는지 확인하는 데에도 이용합니다. 서비스 제공자는 카드 번호 같은 결제 수단 정보를 받지 않습니다.
 - **Google 캘린더:** 이용자가 연동했을 때만, 위에서 설명한 대로 일정을 받습니다.
 
-이 회사들은 미국 회사이며, 정보는 이용자의 나라 밖에서 처리될 수 있습니다. 서비스 제공자는 법률에 따라 요구받은 경우 가지고 있는 정보를 공개할 수 있습니다.
+Google, Apple, RevenueCat은 미국 회사이며, 정보는 이용자의 나라 밖에서 처리될 수 있습니다. 서비스 제공자는 법률에 따라 요구받은 경우 가지고 있는 정보를 공개할 수 있습니다.
 
 ## 이용자의 선택
 

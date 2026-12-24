@@ -28,6 +28,7 @@ Eyeregulus는 앱이 최대한 유용하고 효율적이도록 노력합니다. 
 - [Google AdMob](https://developers.google.com/admob/terms)
 - [Google Analytics for Firebase](https://firebase.google.com/terms/analytics)
 - [RevenueCat](https://www.revenuecat.com/terms)
+- [Shorebird](https://shorebird.dev/terms/)
 
 ## 점성학 면책 사항
 

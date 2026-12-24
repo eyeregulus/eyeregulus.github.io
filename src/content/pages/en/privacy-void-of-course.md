@@ -72,10 +72,11 @@ The following receive information from the Application:
 
 - **Google (Firebase Analytics, AdMob):** the usage statistics and advertising information described above. Firebase Remote Config is also used to check whether there is a new version. https://policies.google.com/privacy
 - **RevenueCat:** to verify in-app purchases and keep your plan after a reinstall, it receives a randomly generated user identifier, purchase and receipt information from the app store, and the country estimated from the IP address. It does not receive your name or birth details. https://www.revenuecat.com/privacy
-- **Google Play and the Apple App Store:** they process payments and refunds themselves. The Service Provider does not receive payment details such as card numbers.
+- **Shorebird:** to download small fixes for the Application, it receives the app ID and version, patch number, operating system and CPU type, and a randomly generated identifier for each installation. https://shorebird.dev/privacy/
+- **Google Play and the Apple App Store:** they process payments and refunds themselves, and are also used to check whether there is a new version. The Service Provider does not receive payment details such as card numbers.
 - **Google Calendar:** receives events as described above, only if you link it.
 
-These are companies based in the United States, and information may be processed outside your country. The Service Provider may disclose information it holds when required by law.
+Google, Apple and RevenueCat are based in the United States, and information may be processed outside your country. The Service Provider may disclose information it holds when required by law.
 
 ## Your Choices
 

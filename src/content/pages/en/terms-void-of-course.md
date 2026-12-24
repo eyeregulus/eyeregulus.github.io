@@ -27,6 +27,7 @@ The app uses third party services that declare their own terms and conditions:
 - [Google AdMob](https://developers.google.com/admob/terms)
 - [Google Analytics for Firebase](https://firebase.google.com/terms/analytics)
 - [RevenueCat](https://www.revenuecat.com/terms)
+- [Shorebird](https://shorebird.dev/terms/)
 
 ## Astrology Disclaimer
 
